@@ -2,8 +2,8 @@
 
 $gallery_heading  = $gallery_heading ?? 'Moments of Connection, Learning & <span class="title-highlight">Celebration</span>';
 $gallery_desc     = $gallery_desc ?? 'A glimpse into our community, shared experiences and milestones.';
-$gallery_btn_text = $gallery_btn_text ?? 'Explore Âme Crystals';
-$gallery_btn_url  = $gallery_btn_url ?? 'ame-crystals';
+$gallery_btn_text = $gallery_btn_text ?? 'Explore Customer Stories';
+$gallery_btn_url  = $gallery_btn_url ?? 'customersstories';
 
 // Alt tags for mindful accessibility
 $gallery_alt_titles = [
