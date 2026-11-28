@@ -53,4 +53,30 @@ $about_banner_btn2_url    = $about_banner_btn2_url ?? '';
             <?php endif; ?>
         </div>
     </div>
+
+    <!-- In-Page Smooth Scroll for Banner Action (Prevents base href redirection) -->
+    <script>
+    (function() {
+        function setupBannerScroll() {
+            var bannerActions = document.querySelectorAll('#aboutBanner a[href*="ourJourney"], #aboutBanner a[href*="ourPurpose"], #aboutBanner .Btn-Banner-Primary');
+            bannerActions.forEach(function(link) {
+                link.addEventListener('click', function(e) {
+                    var target = document.getElementById('ourJourney') || document.getElementById('ourPurpose');
+                    if (target) {
+                        e.preventDefault();
+                        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                        if (history.pushState) {
+                            history.pushState(null, null, '#ourJourney');
+                        }
+                    }
+                });
+            });
+        }
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', setupBannerScroll);
+        } else {
+            setupBannerScroll();
+        }
+    })();
+    </script>
 </section>
