@@ -75,10 +75,10 @@ $shamaa_logo_path = 'assets/product/product-logo-1.png';
     <div class="container journey-container">
         
         <!-- Main Top Row: Left Content & Accordion | Right Portrait Image -->
-        <div class="row align-items-center g-4 g-lg-5 journey-main-row">
+        <div class="row align-items-stretch g-4 g-lg-5 journey-main-row">
             
             <!-- Left Column: Eyebrow, Heading, Lead & 4-Item Accordion -->
-            <div class="col-12 col-lg-7">
+            <div class="col-12 col-lg-7 d-flex flex-column justify-content-center">
                 <div class="journey-content-wrap text-start">
                     
                     <!-- Eyebrow Badge -->
@@ -159,7 +159,7 @@ $shamaa_logo_path = 'assets/product/product-logo-1.png';
             </div>
 
             <!-- Right Column: Tall Portrait Image with Subtle Rounded Edges -->
-            <div class="col-12 col-lg-5">
+            <div class="col-12 col-lg-5 d-flex flex-column">
                 <div class="journey-image-card">
                     <?php if (count($journey_slides) > 1): ?>
                         <div class="swiper journey-swiper">
