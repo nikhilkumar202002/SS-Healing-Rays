@@ -84,6 +84,7 @@ $evolution_milestone_3 = [
 ?>
 
 <section class="purpose-section position-relative" id="ourPurpose" style="background-image: url('<?= htmlspecialchars($purpose_banner_img) ?>');" aria-label="Our Purpose - From Personal Transformation to Shared Purpose">
+    <div id="ourJourney" class="position-absolute" style="top: -90px;"></div>
     <div class="container-fluid purpose-container">
         
         <!-- Row 1: Left Side Content | Right Side Our Journey Images Slider -->
