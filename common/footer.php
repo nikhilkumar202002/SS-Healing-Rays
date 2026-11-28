@@ -26,15 +26,9 @@
                         <img src="assets/logo/main-logo.png" alt="<?= htmlspecialchars($brand_name ?? 'SS Healing Rays') ?>" class="footer-brand-logo">
                     </a>
                 </div>
-                <p class="footer-bio mb-4">
+                <p class="footer-bio mb-0">
                     A sacred and compassionate sanctuary to pause, release stress, restore inner harmony, and nurture mind-body-soul wellbeing through personalized holistic healing modalities.
                 </p>
-                <div class="d-flex gap-2">
-                    <a href="#" class="footer-social-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-                    <a href="#" class="footer-social-btn" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
-                    <a href="#" class="footer-social-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-                    <a href="https://wa.me/919000606792" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
-                </div>
             </div>
 
             <!-- 2. Quick Links Column -->
