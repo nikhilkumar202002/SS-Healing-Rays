@@ -1,9 +1,9 @@
 /* ==========================================================================
    Our Journey Section Component - SS Healing Rays (About Us Page)
    Features:
-     - Strict 2-Line Headline (Marcellus + Playfair Display italic highlight)
+     - Center Narrative & Accordion with Strict 2-Line Headline
+     - Floating Image Left & Floating Image Right (Compact & Elevated)
      - Interactive 4-Item Accordion with Sacred Icons (+ / - toggle)
-     - Right Column Portrait Image Card with smooth Auto-Fade
      - Bottom "Our Shared Vision" card with Âme Crystals & Shamaa brand chips
    ========================================================================== */
 
@@ -25,9 +25,151 @@ html {
 }
 
 .journey-container {
-    max-width: 1240px;
+    max-width: 1260px;
     margin: 0 auto;
     padding: 0 clamp(1.25rem, 4vw, 3rem);
+}
+
+/* ==========================================================================
+   3-Part Flanked Layout (Left Float | Center Content | Right Float)
+   ========================================================================== */
+.journey-layout-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    width: 100%;
+}
+
+@media (min-width: 992px) {
+    .journey-layout-grid {
+        display: grid;
+        grid-template-columns: minmax(180px, 230px) minmax(500px, 680px) minmax(180px, 230px);
+        justify-content: center;
+        align-items: center;
+        gap: clamp(1.5rem, 2.8vw, 3rem);
+    }
+}
+
+.journey-content-center {
+    width: 100%;
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+.journey-content-wrap {
+    width: 100%;
+}
+
+/* Floating Image Wrappers (Desktop) */
+.journey-float-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+.journey-float-left-wrap {
+    justify-content: flex-end;
+}
+
+.journey-float-right-wrap {
+    justify-content: flex-start;
+}
+
+/* Floating Card Component */
+.journey-float-card {
+    position: relative;
+    width: 100%;
+    max-width: 220px;
+    background: #ffffff;
+    padding: 9px;
+    border-radius: 26px;
+    border: 2px solid rgba(255, 255, 255, 0.95);
+    box-shadow: 0 16px 36px rgba(186, 67, 108, 0.12), 0 4px 14px rgba(17, 17, 51, 0.05);
+    transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+    z-index: 2;
+}
+
+.journey-float-left {
+    transform: rotate(-2deg);
+    animation: gentleFloatLeft 6s ease-in-out infinite alternate;
+}
+
+.journey-float-right {
+    transform: rotate(2deg);
+    animation: gentleFloatRight 6s ease-in-out infinite alternate 1.5s;
+}
+
+@keyframes gentleFloatLeft {
+    0% {
+        transform: translateY(0px) rotate(-2deg);
+    }
+    100% {
+        transform: translateY(-14px) rotate(-1deg);
+    }
+}
+
+@keyframes gentleFloatRight {
+    0% {
+        transform: translateY(0px) rotate(2deg);
+    }
+    100% {
+        transform: translateY(-14px) rotate(1deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .journey-float-left,
+    .journey-float-right {
+        animation: none;
+        transform: none;
+    }
+}
+
+.journey-float-card:hover {
+    transform: translateY(-10px) scale(1.03) !important;
+    box-shadow: 0 22px 46px rgba(186, 67, 108, 0.2), 0 6px 18px rgba(17, 17, 51, 0.08);
+}
+
+.journey-float-inner {
+    width: 100%;
+    aspect-ratio: 1 / 1.18;
+    border-radius: 19px;
+    overflow: hidden;
+    background: #ede3df;
+}
+
+.journey-float-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.journey-float-card:hover .journey-float-img {
+    transform: scale(1.05);
+}
+
+/* Mobile Floating Images (< 992px) */
+.journey-floats-mobile {
+    margin: 1.25rem 0 1.75rem 0;
+}
+
+.journey-float-card-sm {
+    width: clamp(130px, 38vw, 160px);
+    max-width: 160px;
+    padding: 6px;
+    border-radius: 20px;
+    animation: none;
+    transform: none;
+}
+
+.journey-float-card-sm .journey-float-inner {
+    border-radius: 15px;
+    aspect-ratio: 1 / 1.15;
 }
 
 /* Eyebrow Badge */
@@ -35,7 +177,7 @@ html {
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    padding: 6px 14px;
+    padding: 6px 16px;
     background: rgba(186, 67, 108, 0.08);
     border: 1px solid rgba(186, 67, 108, 0.18);
     border-radius: 50px;
@@ -84,10 +226,10 @@ html {
 /* Lead Description */
 .journey-lead-desc {
     font-family: var(--brand-font-sans, 'Lato', sans-serif);
-    font-size: clamp(0.98rem, 1.05vw, 1.1rem);
+    font-size: clamp(0.98rem, 1.05vw, 1.08rem);
     color: #4b5563;
     line-height: 1.7;
-    max-width: 620px;
+    max-width: 600px;
 }
 
 /* Accordion */
@@ -95,6 +237,7 @@ html {
     display: flex;
     flex-direction: column;
     gap: 12px;
+    width: 100%;
 }
 
 .journey-acc-item {
@@ -201,43 +344,15 @@ html {
     text-justify: inter-word;
 }
 
-/* Right Column: Tall Portrait Image Card */
-.journey-image-card {
-    border-radius: 28px;
-    overflow: hidden;
-    box-shadow: 0 14px 36px rgba(17, 17, 51, 0.09);
-    width: 100%;
-    max-width: 480px;
-    position: relative;
-    background: #ede3df;
-    margin: 0 auto;
-}
-
-.journey-swiper {
-    width: 100%;
-    height: auto;
-}
-
-.journey-swiper .swiper-wrapper,
-.journey-swiper .swiper-slide {
-    width: 100%;
-    height: auto;
-}
-
-.journey-slide-img {
-    width: 100%;
-    height: auto;
-    display: block;
-    object-fit: cover;
-}
-
-/* Bottom Card: Our Shared Vision */
+/* ==========================================================================
+   Bottom Card: Our Shared Vision
+   ========================================================================== */
 .journey-vision-card {
     background: #ffffff;
     border: 1.5px solid rgba(186, 67, 108, 0.16);
     border-radius: 22px;
     padding: clamp(1.75rem, 3vw, 2.5rem);
-    margin-top: clamp(2.5rem, 4vw, 3.5rem);
+    margin-top: clamp(3rem, 5vw, 4rem);
     box-shadow: 0 4px 20px rgba(186, 67, 108, 0.05);
 }
 
@@ -347,10 +462,6 @@ html {
     .vision-cards-stack {
         padding-left: 0;
         padding-top: 0.5rem;
-    }
-    .journey-image-card {
-        min-height: 380px;
-        max-height: 420px;
     }
     .journey-acc-body {
         padding-left: 18px;
