@@ -18,29 +18,14 @@ $about_healing_paragraphs = $about_healing_paragraphs ?? [
     'Founded by <strong>Sreeparvathy CM</strong> and <strong>Sravanti Chitturi</strong>, SS Healing Rays is a wellness, healing, coaching and learning platform shaped by our own experiences and years of practice.',
     'We bring together different modalities and practical approaches through personal sessions, courses, workshops and wellness initiatives—guided by each person\'s needs.',
 ];
-
-$about_healing_stats = $about_healing_stats ?? [
-    [
-        'number' => '10',
-        'suffix' => '+',
-        'unit'   => 'years',
-        'icon'   => 'bi-clock-history',
-    ],
-    [
-        'number' => '500',
-        'suffix' => '+',
-        'unit'   => 'people reached',
-        'icon'   => 'bi-people',
-    ],
-];
 ?>
 
 <section class="about-healing-section position-relative" id="aboutCenter" aria-label="About SS Healing Rays Center - Who We Are">
     <div class="container">
-        <div class="row align-items-stretch justify-content-center about-healing-row">
+        <div class="row align-items-center justify-content-center about-healing-row">
             
             <!-- Left Column: Single Visual Showcase Image -->
-            <div class="col-12 col-lg-6 d-flex justify-content-center justify-content-lg-end align-items-stretch">
+            <div class="col-12 col-lg-6 d-flex justify-content-center justify-content-lg-end align-items-center">
                 <div class="about-healing-image-wrapper">
                     <div class="about-healing-image-card">
                         <img src="<?= htmlspecialchars($about_healing_img) ?>" 
@@ -50,8 +35,8 @@ $about_healing_stats = $about_healing_stats ?? [
                 </div>
             </div>
 
-            <!-- Right Column: Heading & Content Box -->
-            <div class="col-12 col-lg-6 d-flex flex-column justify-content-center justify-content-lg-start">
+            <!-- Right Column: Heading & Content Box (Vertically Centered) -->
+            <div class="col-12 col-lg-6 d-flex flex-column justify-content-center">
                 <div class="about-healing-content w-100">
                     
                     <!-- Eyebrow Badge -->
@@ -77,29 +62,6 @@ $about_healing_stats = $about_healing_stats ?? [
                         <?php foreach ($about_healing_paragraphs as $para): ?>
                             <p><?= $para ?></p>
                         <?php endforeach; ?>
-                    </div>
-
-                    <!-- Trust & Impact Stats Counter (1 Row x 2 Columns) -->
-                    <div class="about-healing-stats" id="aboutHealingStats">
-                        <div class="row g-3 g-sm-4 healing-stats-row">
-                            <?php foreach ($about_healing_stats as $stat): ?>
-                                <div class="col-6">
-                                    <div class="healing-stat-card">
-                                        <div class="stat-icon-wrap" aria-hidden="true">
-                                            <i class="bi <?= htmlspecialchars($stat['icon']) ?>"></i>
-                                        </div>
-                                        <div class="stat-info">
-                                            <div class="stat-number-wrap">
-                                                <span class="stat-number counter-count" data-target="<?= htmlspecialchars($stat['number']) ?>"><?= htmlspecialchars($stat['number']) ?></span><span class="stat-suffix"><?= htmlspecialchars($stat['suffix']) ?></span>
-                                            </div>
-                                            <?php if (!empty($stat['unit'])): ?>
-                                                <span class="stat-unit"><?= htmlspecialchars($stat['unit']) ?></span>
-                                            <?php endif; ?>
-                                        </div>
-                                    </div>
-                                </div>
-                            <?php endforeach; ?>
-                        </div>
                     </div>
 
                 </div>

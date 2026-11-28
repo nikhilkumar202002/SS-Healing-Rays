@@ -10,6 +10,7 @@ $cta_url          = 'https://wa.me/919000606792';
 include __DIR__ . '/common/header.php';
 include __DIR__ . '/about-us/aboutusbanner.php';
 include __DIR__ . '/about-us/aboutthehealing.php';
+include __DIR__ . '/home/counter.php';
 include __DIR__ . '/about-us/aboutourpurpose.php';
 include __DIR__ . '/about-us/aboutvisionmission.php';
 
