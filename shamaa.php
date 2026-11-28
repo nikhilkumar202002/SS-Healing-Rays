@@ -61,7 +61,7 @@ if (!file_exists(__DIR__ . '/' . $shamaa_about_img)) {
             </div>
 
             <div class="col-12 col-lg-6 shamaa-about-content-col">
-                <p class="wellness-pretitle">Mindful Movement &amp; Somatic Healing</p>
+                <p class="wellness-pretitle">MINDFUL MOVEMENT &amp; SOMATIC HEALING</p>
                 <h2 class="wellness-heading mb-2">
                     Movement as Medicine, <br><em>Breath as Harmony</em>
                 </h2>
@@ -384,7 +384,7 @@ $shamaa_highlights = [
         'desc'  => 'One-to-one and group options.',
     ],
     [
-        'icon'  => 'bi bi-clock-history',
+        'icon'  => 'bi bi-clock',
         'title' => 'Flexible Timings',
         'desc'  => 'Suitable for different time zones.',
     ],
@@ -415,13 +415,13 @@ $shamaa_slider_images = [
             <div class="shamaa-guided-header text-center max-w-860 mx-auto mb-5">
                 <p class="wellness-pretitle mb-2">PERSONAL GUIDANCE, WHEREVER YOU ARE</p>
                 <h2 class="shamaa-guided-heading mb-2">
-                    A Guided <em>Wellness Experience</em>
+                    A Guided Wellness Experience, <br><em>Wherever You Are</em>
                 </h2>
                 <p class="shamaa-guided-subheading mb-3">
                     <strong>Personal Guidance. Meaningful Practice. Holistic Well-being.</strong>
                 </p>
                 <p class="shamaa-guided-desc mx-auto mb-0">
-                    SHAMAA brings personalized online yoga and wellness sessions to the comfort of your home. Through one-to-one and group guidance, explore movement, breath and relaxation at your own pace.
+                    SHAMAA offers guided online yoga and wellness sessions, making it possible for participants to practise from the comfort of their own homes. Sessions are shaped around individual needs, comfort and wellness goals. Whether through personalized one-to-one guidance or group practice, participants are supported in exploring movement, breath, relaxation and yogic practices at a pace that feels appropriate to them.
                 </p>
             </div>
             <div class="shamaa-highlights-grid">
