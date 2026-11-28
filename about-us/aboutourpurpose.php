@@ -15,6 +15,21 @@ $purpose_quote_impact = $purpose_quote_impact ?? 'That became the beginning of o
 
 $purpose_para_3 = $purpose_para_3 ?? 'As we learned and practised, the way we experienced and responded to life began to change. Our circumstances had not changed much, but our energy, relationships and sense of wellbeing did. We realised that what was helping us could also help others.';
 
+// Journey Images from assets/images/about/ (auto-detected)
+$journey_images = [];
+$about_img_dir = dirname(__DIR__) . '/assets/images/about';
+foreach (glob($about_img_dir . '/our-journey-*.*') as $filepath) {
+    $journey_images[] = 'assets/images/about/' . basename($filepath);
+}
+if (empty($journey_images)) {
+    $journey_images = [
+        'assets/images/about/our-journey-1.jpg',
+        'assets/images/about/our-journey-2.jpg',
+    ];
+}
+natsort($journey_images);
+$journey_images = array_values($journey_images);
+
 // Evolution Images from assets/images/about/
 $evolution_img_1 = $evolution_img_1 ?? (
     file_exists(dirname(__DIR__) . '/assets/images/about/How-work-evolved-1.jpg') 
@@ -71,51 +86,81 @@ $evolution_milestone_3 = [
 <section class="purpose-section position-relative" id="ourPurpose" style="background-image: url('<?= htmlspecialchars($purpose_banner_img) ?>');" aria-label="Our Purpose - From Personal Transformation to Shared Purpose">
     <div class="container-fluid purpose-container">
         
-        <div class="purpose-content-wrap mx-auto text-center">
+        <!-- Row 1: Left Side Content | Right Side Our Journey Images Slider -->
+        <div class="row align-items-center g-4 g-lg-5 mb-5 pb-lg-3 purpose-hero-row">
             
-            <?php if (!empty($purpose_badge)): ?>
-                <!-- Unified Eyebrow Badge -->
-                <div class="purpose-badge mb-3">
-                    <span class="badge-icon" aria-hidden="true"><i class="bi bi-compass"></i></span>
-                    <span class="badge-text"><?= htmlspecialchars($purpose_badge) ?></span>
+            <!-- Left Side: Narrative Content Column -->
+            <div class="col-12 col-lg-7">
+                <div class="purpose-narrative-wrap text-start">
+                    
+                    <?php if (!empty($purpose_badge)): ?>
+                        <!-- Unified Eyebrow Badge -->
+                        <div class="purpose-badge mb-3">
+                            <span class="badge-icon" aria-hidden="true"><i class="bi bi-compass"></i></span>
+                            <span class="badge-text"><?= htmlspecialchars($purpose_badge) ?></span>
+                        </div>
+                    <?php endif; ?>
+
+                    <!-- Main Heading: Strict 2 Lines Layout -->
+                    <h2 class="purpose-heading text-start mb-3">
+                        <span class="purpose-title-line"><?= htmlspecialchars($purpose_title_1) ?></span>
+                        <span class="purpose-title-line">
+                            <span class="title-highlight"><?= htmlspecialchars($purpose_title_highlight) ?></span>
+                        </span>
+                    </h2>
+
+                    <!-- Story Narrative Paragraphs -->
+                    <div class="purpose-description-wrap text-start">
+                        <p class="purpose-description">
+                            <?= htmlspecialchars($purpose_para_1) ?>
+                        </p>
+
+                        <p class="purpose-description">
+                            <?= htmlspecialchars($purpose_para_2) ?>
+                        </p>
+
+                        <!-- Pivotal Teacher Quote Callout -->
+                        <div class="purpose-quote-callout my-4 text-start">
+                            <blockquote class="purpose-quote">
+                                <?= htmlspecialchars($purpose_quote) ?>
+                            </blockquote>
+                            <p class="purpose-quote-impact">
+                                <?= htmlspecialchars($purpose_quote_impact) ?>
+                            </p>
+                        </div>
+
+                        <p class="purpose-description mb-0">
+                            <?= htmlspecialchars($purpose_para_3) ?>
+                        </p>
+                    </div>
+
                 </div>
-            <?php endif; ?>
-
-            <!-- Main Heading: Strict 2 Lines Layout -->
-            <h2 class="purpose-heading">
-                <span class="purpose-title-line"><?= htmlspecialchars($purpose_title_1) ?></span>
-                <span class="purpose-title-line">
-                    <span class="title-highlight"><?= htmlspecialchars($purpose_title_highlight) ?></span>
-                </span>
-            </h2>
-
-            <!-- Center-Aligned Full-Width Story Narrative -->
-            <div class="purpose-description-wrap">
-                <p class="purpose-description">
-                    <?= htmlspecialchars($purpose_para_1) ?>
-                </p>
-
-                <p class="purpose-description">
-                    <?= htmlspecialchars($purpose_para_2) ?>
-                </p>
-
-                <!-- Pivotal Teacher Quote Callout -->
-                <div class="purpose-quote-callout mx-auto my-3 text-center">
-                    <blockquote class="purpose-quote">
-                        <?= htmlspecialchars($purpose_quote) ?>
-                    </blockquote>
-                    <p class="purpose-quote-impact">
-                        <?= htmlspecialchars($purpose_quote_impact) ?>
-                    </p>
-                </div>
-
-                <p class="purpose-description">
-                    <?= htmlspecialchars($purpose_para_3) ?>
-                </p>
             </div>
 
-            <!-- Evolution Journey Grid: Row 1 (2 Columns) & Row 2 (3rd Item Full Width) -->
-            <div class="purpose-evolution-grid mx-auto">
+            <!-- Right Side: Our Journey Images Slider with Auto Fade Animation -->
+            <div class="col-12 col-lg-5">
+                <div class="purpose-slider-card">
+                    <div class="swiper purpose-journey-swiper" id="purposeJourneySwiper">
+                        <div class="swiper-wrapper">
+                            <?php foreach ($journey_images as $index => $img): ?>
+                                <div class="swiper-slide purpose-journey-slide">
+                                    <img src="<?= htmlspecialchars($img) ?>" 
+                                         alt="Our Journey Milestone <?= $index + 1 ?> - SS Healing Rays" 
+                                         class="purpose-journey-img"
+                                         loading="lazy">
+                                </div>
+                            <?php endforeach; ?>
+                        </div>
+                        <!-- Subtle pagination dots -->
+                        <div class="swiper-pagination purpose-journey-pagination"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Row 2: Evolution Journey Grid: Row 1 (2 Columns) & Row 2 (3rd Item Full Width) -->
+        <div class="purpose-evolution-grid mx-auto">
                 
                 <!-- Row 1: 2 Columns for Milestones 1 & 2 -->
                 <div class="row g-4 align-items-stretch">
@@ -235,4 +280,35 @@ $evolution_milestone_3 = [
         </div>
 
     </div>
+
+    <!-- Swiper Fade Animation Initialization for Our Journey -->
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        function initPurposeJourneySwiper() {
+            var swiperEl = document.getElementById('purposeJourneySwiper');
+            if (swiperEl && typeof Swiper !== 'undefined') {
+                new Swiper('#purposeJourneySwiper', {
+                    effect: 'fade',
+                    fadeEffect: {
+                        crossFade: true
+                    },
+                    speed: 1200,
+                    loop: true,
+                    autoplay: {
+                        delay: 3500,
+                        disableOnInteraction: false,
+                        pauseOnMouseEnter: true
+                    },
+                    pagination: {
+                        el: '.purpose-journey-pagination',
+                        clickable: true
+                    }
+                });
+            } else if (swiperEl) {
+                setTimeout(initPurposeJourneySwiper, 150);
+            }
+        }
+        initPurposeJourneySwiper();
+    });
+    </script>
 </section>
