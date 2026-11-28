@@ -20,7 +20,7 @@ $banner_slides = $banner_slides ?? [
         'btn2_attr'   => 'title="Call ' . htmlspecialchars($banner_phone_num) . '"',
     ],
     [
-        'image'       => 'assets/banner/banner-3.jpeg',
+        'image'       => 'assets/banner/hero-main-banner-2.jpg',
         'title'       => 'Awaken Your <em>Potential,</em><br>Embrace Mindful <em>Growth</em>',
         'description' => 'Join empowering wellness master classes, guided group meditation and certified healing courses designed to nurture deep peace and radiant vitality.',
         'btn1_text'   => 'Join Workshop',
