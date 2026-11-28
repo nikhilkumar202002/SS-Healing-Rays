@@ -48,7 +48,7 @@ $nav_items = $nav_items ?? [
         ],
     ],
     'stories' => [
-        'label' => 'Customer Stories',
+        'label' => 'Client story',
         'url'   => 'customersstories',
     ],
     'contact' => [
