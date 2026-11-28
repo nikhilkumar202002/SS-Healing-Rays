@@ -1,15 +1,4 @@
 <?php
-/**
- * ==============================================================================
- * Philosophy Section Component - SS Healing Rays (About Us Page)
- * Features:
- *   - Pure White Background (#ffffff)
- *   - Four Philosophy Cards (01 to 04)
- *   - Soft lilac/blush tinted cards with smooth hover elevation
- *   - Marcellus + Playfair Display italic headline
- * Dedicated Stylesheet: assets/css/aboutusphylosophy.css
- * ==============================================================================
- */
 
 $philosophy_heading     = $philosophy_heading ?? 'Different People. Different Needs.<br class="d-none d-md-inline"> <span class="title-highlight">Personalised Pathways.</span>';
 $philosophy_subtitle    = $philosophy_subtitle ?? "We don't believe in a one-size-fits-all approach to transformation. Our work begins with understanding you, your concerns and what you wish to change. We then explore suitable practices and approaches to create a pathway that respects your needs and pace.";
