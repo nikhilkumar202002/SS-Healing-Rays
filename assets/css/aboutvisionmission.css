@@ -159,6 +159,8 @@
     line-height: 1.84;
     color: #475569;
     margin: 0;
+    text-align: justify;
+    text-justify: inter-word;
 }
 
 /* 4. Responsive Breakpoints */
