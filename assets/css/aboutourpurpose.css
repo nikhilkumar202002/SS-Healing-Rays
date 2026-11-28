@@ -44,16 +44,16 @@ html {
 @media (min-width: 992px) {
     .journey-layout-grid {
         display: grid;
-        grid-template-columns: minmax(180px, 230px) minmax(500px, 680px) minmax(180px, 230px);
+        grid-template-columns: minmax(160px, 210px) minmax(540px, 740px) minmax(160px, 210px);
         justify-content: center;
         align-items: center;
-        gap: clamp(1.5rem, 2.8vw, 3rem);
+        gap: clamp(1.25rem, 2.5vw, 2.75rem);
     }
 }
 
 .journey-content-center {
     width: 100%;
-    max-width: 680px;
+    max-width: 740px;
     margin: 0 auto;
 }
 
@@ -78,16 +78,17 @@ html {
     justify-content: flex-start;
 }
 
-/* Floating Card Component */
+/* Floating Card Component (Edge-to-edge image, no outer white) */
 .journey-float-card {
     position: relative;
     width: 100%;
-    max-width: 220px;
-    background: #ffffff;
-    padding: 9px;
-    border-radius: 26px;
-    border: 2px solid rgba(255, 255, 255, 0.95);
-    box-shadow: 0 16px 36px rgba(186, 67, 108, 0.12), 0 4px 14px rgba(17, 17, 51, 0.05);
+    max-width: 210px;
+    background: transparent;
+    padding: 0;
+    border-radius: 22px;
+    border: none;
+    overflow: hidden;
+    box-shadow: 0 16px 36px rgba(17, 17, 51, 0.14), 0 4px 14px rgba(186, 67, 108, 0.08);
     transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.45s cubic-bezier(0.16, 1, 0.3, 1);
     z-index: 2;
 }
@@ -130,13 +131,13 @@ html {
 
 .journey-float-card:hover {
     transform: translateY(-10px) scale(1.03) !important;
-    box-shadow: 0 22px 46px rgba(186, 67, 108, 0.2), 0 6px 18px rgba(17, 17, 51, 0.08);
+    box-shadow: 0 22px 46px rgba(186, 67, 108, 0.22), 0 6px 18px rgba(17, 17, 51, 0.12);
 }
 
 .journey-float-inner {
     width: 100%;
     aspect-ratio: 1 / 1.18;
-    border-radius: 19px;
+    border-radius: 22px;
     overflow: hidden;
     background: #ede3df;
 }
@@ -159,16 +160,16 @@ html {
 }
 
 .journey-float-card-sm {
-    width: clamp(130px, 38vw, 160px);
-    max-width: 160px;
-    padding: 6px;
-    border-radius: 20px;
+    width: clamp(130px, 38vw, 155px);
+    max-width: 155px;
+    padding: 0;
+    border-radius: 18px;
     animation: none;
     transform: none;
 }
 
 .journey-float-card-sm .journey-float-inner {
-    border-radius: 15px;
+    border-radius: 18px;
     aspect-ratio: 1 / 1.15;
 }
 
@@ -208,14 +209,27 @@ html {
     line-height: 1;
 }
 
-/* Main Heading */
+/* Main Heading - Strict 2-Line Headline */
 .journey-heading {
     font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
-    font-size: clamp(2rem, 3.2vw, 3rem);
+    font-size: clamp(1.75rem, 2.6vw, 2.75rem);
     font-weight: 400;
     line-height: 1.25;
     color: var(--heading-color, #111133);
     letter-spacing: -0.015em;
+    max-width: 100%;
+}
+
+.journey-heading .heading-line-1,
+.journey-heading .heading-line-2 {
+    display: block;
+}
+
+@media (min-width: 576px) {
+    .journey-heading .heading-line-1,
+    .journey-heading .heading-line-2 {
+        white-space: nowrap;
+    }
 }
 
 .journey-heading .title-highlight {

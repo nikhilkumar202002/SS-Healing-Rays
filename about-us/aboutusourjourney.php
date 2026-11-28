@@ -102,8 +102,8 @@ $shamaa_logo_path = 'assets/product/product-logo-1.png';
 
                     <!-- Main Heading: Strict 2 Lines Layout (Centered) -->
                     <h2 class="journey-heading text-center mb-3">
-                        <span class="d-block"><?= htmlspecialchars($journey_title_1) ?></span>
-                        <span class="d-block title-highlight fst-italic"><?= htmlspecialchars($journey_title_highlight) ?></span>
+                        <span class="heading-line-1"><?= htmlspecialchars($journey_title_1) ?></span>
+                        <span class="heading-line-2 title-highlight fst-italic"><?= htmlspecialchars($journey_title_highlight) ?></span>
                     </h2>
 
                     <!-- Lead Paragraph (Centered) -->
