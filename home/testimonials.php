@@ -6,63 +6,66 @@ $testimonials_title_2         = $testimonials_title_2 ?? 'Felt from the';
 $testimonials_title_highlight = $testimonials_title_highlight ?? 'Heart';
 $testimonials_grid_items = $testimonials_grid_items ?? [
 
+    // --- ROW 1: SHAMAA WELLNESS & HEALING ---
+    // 01 · THERAPEUTIC YOGA · MEERA · AUSTRALIA
     [
         'type'        => 'testimonial',
         'stars'       => 5,
-        'highlight'   => '21-Day Reikithon · Calm, Clarity & Inner Connection',
-        'category'    => 'Transformative Story',
-        'description' => 'The 21-Day Reikithon was an enriching and grounding experience. Through daily self-healing, I felt a deeper sense of calm, clarity and inner connection, and became more aware of my emotions and energy. I am sincerely grateful to Sreeparvathy and Sravanti for creating such a powerful space. It is an experience I will always carry with me.',
-        'name'        => 'Shalini Varshne',
+        'highlight'   => 'Therapeutic Yoga · From Yoga Hesitation to Confidence',
+        'category'    => 'SHAMAA · Therapeutic Yoga',
+        'description' => "I was struggling with stress and anxiety and was initially hesitant to even step onto a yoga mat. With Sravanti's patient guidance, we started with simple breathwork and mudras. Today, I confidently practise Surya Namaskara and feel proud of how far I have come.",
+        'name'        => 'Meera · Australia',
     ],
 
+    // 02 · PERSONALIZED YOGA · SOUJANYA · USA
     [
         'type'        => 'testimonial',
         'stars'       => 5,
-        'highlight'   => 'Tiger’s Eye · Confidence & Career Progress',
+        'highlight'   => 'Personalized Yoga · A Journey Towards a Healthier Lifestyle',
+        'category'    => 'SHAMAA · Personalized Yoga',
+        'description' => "I wanted to improve my fitness and build a healthier lifestyle but struggled with consistency. The personalized yoga sessions helped me progress at my own pace, understand my body and develop a regular wellness routine. I truly appreciate the individual attention and encouragement.",
+        'name'        => 'Soujanya · USA',
+    ],
+
+    // 03 · EFT · ANJALI · BENGALURU, INDIA
+    [
+        'type'        => 'testimonial',
+        'stars'       => 5,
+        'highlight'   => 'EFT · Overcoming Fear, Embracing Confidence',
+        'category'    => 'SHAMAA · EFT',
+        'description' => "I had a deep fear of interviews despite being confident in my professional abilities. After an EFT session with Sravanti, I felt better prepared and approached an important interview with confidence. I went on to receive a wonderful salary hike!",
+        'name'        => 'Anjali · Bengaluru, India',
+    ],
+
+    // --- ROW 2: ÂME CRYSTALS ---
+    // 01 · TIGER'S EYE · APARNA AKELLA
+    [
+        'type'        => 'testimonial',
+        'stars'       => 5,
+        'highlight'   => 'Tiger’s Eye · Finding Confidence & Career Clarity',
         'category'    => 'Âme Crystals',
-        'description' => 'During a difficult career phase, I was struggling with low self-esteem and a lack of clarity. After reaching out to Parvathy for crystal suggestions, I felt the crystals supported my confidence, alongside my self-healing practice. I continued applying for jobs and eventually found a role that felt tailor-made for me. I am grateful to Parvathy, the crystals and Reiki energy for supporting me through that journey.',
+        'description' => "During a difficult career phase, I struggled with low confidence and clarity. With Parvathy's crystal guidance and my self-healing practice, I gradually rebuilt my confidence and continued pursuing opportunities. Eventually, I found a role that felt tailor-made for me!",
         'name'        => 'Aparna Akella',
     ],
 
-    // 3. Reiki highlight: Reiki Level 1 & 2 – A Journey of Self-Healing (Anita Gopal)
+    // 02 · LAPIS LAZULI · RADHIKA P.
     [
         'type'        => 'testimonial',
         'stars'       => 5,
-        'highlight'   => 'Reiki Level 1 & 2 · A Journey of Self-Healing',
-        'category'    => 'Reiki Training',
-        'description' => 'My Reiki journey with Sree Parvathy has been a blessing. Reiki Level 1 brought a gentle but powerful shift in self-awareness and inner peace. As I progressed to Level 2, I experienced greater emotional balance, clarity and a deeper spiritual connection. Her patience, wisdom and support created a welcoming space for learning. Reiki has become more than a technique for me—it is a way of life rooted in love, gratitude and connection.',
-        'name'        => 'Anita Gopal',
-    ],
-
-    // --- ROW 2 ---
-    // 4. Âme Crystals highlight: Lapis Lazuli – Focus & Creative Flow (Radhika P.)
-    [
-        'type'        => 'testimonial',
-        'stars'       => 5,
-        'highlight'   => 'Lapis Lazuli · Focus & Creative Flow',
+        'highlight'   => 'Lapis Lazuli · Unlocking Creativity & Focus',
         'category'    => 'Âme Crystals',
-        'description' => 'Lapis Lazuli works beautifully for me when I am choreographing my dances. When I get stuck with steps or movements, wearing the bracelet helps me settle into the process. Give it a little time, and things begin to flow—not just easily, but amazingly too.',
+        'description' => "Lapis Lazuli works beautifully for me when I choreograph my dances. Whenever I get stuck with steps or movements, wearing the bracelet helps me settle into the process. Give it a little time, and creativity begins to flow!",
         'name'        => 'Radhika P.',
     ],
 
-    // 5. EFT highlight: A Lighter, Clearer Feeling (Dhanalakshmi Sudheer)
+    // 03 · PINK RHODONITE · DIVYA
     [
         'type'        => 'testimonial',
         'stars'       => 5,
-        'highlight'   => 'EFT Session · A Lighter, Clearer Feeling',
-        'category'    => 'EFT & Emotional Clarity',
-        'description' => 'My EFT session with Parvathy was an eye-opening experience. She created a calm, supportive space that helped me connect with emotions I had not realised I was carrying. The process was simple yet powerful, and I felt lighter, clearer and more grounded by the end. I would recommend EFT to anyone seeking emotional clarity, stress reduction or greater inner balance.',
-        'name'        => 'Dhanalakshmi Sudheer',
-    ],
-
-    // 6. Transformative story: Energy Routine – Making Space for Self-Care (Merry)
-    [
-        'type'        => 'testimonial',
-        'stars'       => 5,
-        'highlight'   => 'Energy Routine · Making Space for Self-Care',
-        'category'    => 'Transformative Story',
-        'description' => 'Thank you, Parvathy and Sravanti, for bringing us together for this wonderful session. Initially, I found it difficult to make time for the energy exercises, but things have changed and I now enjoy doing them.',
-        'name'        => 'Merry',
+        'highlight'   => 'Pink Rhodonite · Emotional Balance & Inner Resilience',
+        'category'    => 'Âme Crystals',
+        'description' => "I started wearing Pink Rhodonite with the intention of letting go of the past and protecting my happiness. I now find myself responding more practically, facing difficult emotions with greater balance and learning not to judge myself or others.",
+        'name'        => 'Divya',
     ],
 ];
 ?>
