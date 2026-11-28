@@ -11,7 +11,7 @@ include __DIR__ . '/common/header.php';
 include __DIR__ . '/about-us/aboutusbanner.php';
 include __DIR__ . '/about-us/aboutthehealing.php';
 include __DIR__ . '/home/counter.php';
-include __DIR__ . '/about-us/aboutourpurpose.php';
+include __DIR__ . '/about-us/aboutusourjourney.php';
 include __DIR__ . '/about-us/aboutvisionmission.php';
 
 // include __DIR__ . '/about-us/aboutusphylosophy.php';

@@ -1,10 +1,10 @@
 /* ==========================================================================
-   Our Purpose Section Component - SS Healing Rays (About Us Page)
+   Our Journey Section Component - SS Healing Rays (About Us Page)
    Features:
-     - Full background banner view from assets/banner/about-banner.jpg
-     - Complete visibility of botanical leaves on left & right flanks
      - Strict 2-Line Headline (Marcellus + Playfair Display italic highlight)
-     - Full-width center-aligned description text
+     - Interactive 4-Item Accordion with Sacred Icons (+ / - toggle)
+     - Right Column Portrait Image Card with smooth Auto-Fade
+     - Bottom "Our Shared Vision" card with Âme Crystals & Shamaa brand chips
    ========================================================================== */
 
 html {
@@ -16,77 +16,49 @@ html {
     scroll-margin-top: 90px;
 }
 
-.purpose-section {
+.journey-section {
     position: relative;
     padding: clamp(4.5rem, 6.5vw, 6.5rem) 0;
-    background-color: #fbf0ee;
-    background-image: var(--purpose-bg, url('../banner/about-banner.jpg'));
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center center;
+    background-color: #fbf5f3;
     width: 100%;
     overflow: hidden;
 }
 
-/* Ensure no overlay covers or fades out the background image */
-.purpose-section::before,
-.purpose-section::after {
-    display: none !important;
-    content: none !important;
+.journey-container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 clamp(1.25rem, 4vw, 3rem);
 }
 
-.purpose-container {
-    position: relative;
-    z-index: 2;
-    max-width: 1400px;
-    width: 100%;
-    margin-left: auto;
-    margin-right: auto;
-    padding: 0 clamp(1.5rem, 6vw, 6.5rem);
-}
-
-/* 1. Hero Row: Left Content & Right Slider */
-.purpose-hero-row {
-    position: relative;
-    z-index: 2;
-}
-
-.purpose-narrative-wrap {
-    width: 100%;
-}
-
-/* Eyebrow Badge (Unified Brand Design) */
-.purpose-badge {
+/* Eyebrow Badge */
+.journey-badge {
     display: inline-flex;
     align-items: center;
     gap: 8px;
     padding: 6px 14px;
     background: rgba(186, 67, 108, 0.08);
-    border: 1px solid rgba(186, 67, 108, 0.16);
+    border: 1px solid rgba(186, 67, 108, 0.18);
     border-radius: 50px;
-    margin-bottom: 0.95rem;
 }
 
-.purpose-badge .badge-icon {
+.journey-badge .badge-icon {
     color: var(--secondary-color, #ba436c);
-    font-size: 0.92rem;
     display: inline-flex;
     align-items: center;
     justify-content: center;
     line-height: 1;
 }
 
-.purpose-badge .badge-icon svg,
-.purpose-badge .identity-badge-icon {
-    width: 20px;
-    height: 20px;
+.journey-badge .badge-icon svg {
+    width: 18px;
+    height: 18px;
     fill: currentColor;
     display: block;
 }
 
-.purpose-badge .badge-text {
+.journey-badge .badge-text {
     font-family: var(--brand-font-sans, 'Lato', sans-serif);
-    font-size: clamp(0.76rem, 0.84vw, 0.82rem);
+    font-size: 0.78rem;
     font-weight: 700;
     letter-spacing: 0.14em;
     text-transform: uppercase;
@@ -94,444 +66,288 @@ html {
     line-height: 1;
 }
 
-/* Main Heading: Strict 2 Lines Layout */
-.purpose-heading {
+/* Main Heading */
+.journey-heading {
     font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
-    font-size: clamp(2rem, 2.8vw, 2.75rem);
+    font-size: clamp(2rem, 3.2vw, 3rem);
     font-weight: 400;
     line-height: 1.25;
     color: var(--heading-color, #111133);
-    margin: 0 0 clamp(1.25rem, 1.8vw, 1.65rem);
     letter-spacing: -0.015em;
-    width: 100%;
 }
 
-.purpose-heading .purpose-title-line {
-    display: block;
-}
-
-.purpose-heading .purpose-title-line:nth-child(2) {
-    margin-top: 0.25rem;
-}
-
-.purpose-heading .title-highlight {
-    font-family: var(--brand-font-serif, 'Playfair Display', Georgia, serif);
-    font-style: italic;
-    font-weight: 600;
+.journey-heading .title-highlight {
+    font-family: var(--brand-font-playfair, 'Playfair Display', Georgia, serif);
     color: var(--secondary-color, #ba436c);
 }
 
-/* 2. Story Narrative Paragraphs */
-.purpose-description-wrap {
-    width: 100%;
-    margin: 0;
-}
-
-.purpose-description {
-    font-family: var(--brand-font-sans, 'Lato', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif);
-    font-size: clamp(0.98rem, 1.06vw, 1.05rem);
-    font-weight: 400;
-    line-height: 1.84;
-    color: #3b3b4f;
-    margin: 0 0 1.2rem;
-    letter-spacing: 0.005em;
-    text-align: justify;
-    text-justify: inter-word;
-    width: 100%;
-}
-
-.purpose-description:last-child {
-    margin-bottom: 0;
-}
-
-/* 3. Pivotal Teacher Quote Callout */
-.purpose-quote-callout {
-    background: rgba(255, 255, 255, 0.82);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border: 1px solid rgba(186, 67, 108, 0.2);
-    border-left: 4px solid var(--secondary-color, #ba436c);
-    border-radius: 16px;
-    padding: clamp(1.15rem, 1.6vw, 1.45rem) clamp(1.25rem, 2vw, 1.75rem);
-    box-shadow: 0 8px 24px rgba(186, 67, 108, 0.05);
-}
-
-.purpose-quote {
-    font-family: var(--brand-font-serif, 'Playfair Display', Georgia, serif);
-    font-style: italic;
-    font-size: clamp(1.05rem, 1.22vw, 1.2rem);
-    font-weight: 500;
-    line-height: 1.68;
-    color: var(--primary-color, #82387a);
-    margin: 0 0 0.5rem 0;
-}
-
-.purpose-quote-impact {
+/* Lead Description */
+.journey-lead-desc {
     font-family: var(--brand-font-sans, 'Lato', sans-serif);
-    font-size: clamp(0.82rem, 0.9vw, 0.88rem);
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--secondary-color, #ba436c);
-    margin: 0;
+    font-size: clamp(0.98rem, 1.05vw, 1.1rem);
+    color: #4b5563;
+    line-height: 1.7;
+    max-width: 620px;
 }
 
-/* 3.5. Right Side: Our Journey Images Slider with Auto Fade */
-.purpose-slider-card {
-    position: relative;
-    width: 100%;
-    border-radius: 24px;
-    overflow: hidden;
+/* Accordion */
+.journey-accordion {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.journey-acc-item {
     background: #ffffff;
-    border: 1.5px solid rgba(186, 67, 108, 0.2);
-    box-shadow: 0 16px 40px -12px rgba(186, 67, 108, 0.16), 0 4px 16px rgba(17, 17, 51, 0.04);
-    transition: transform 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+    border: 1.5px solid rgba(186, 67, 108, 0.14);
+    border-radius: 18px;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: 0 2px 8px rgba(186, 67, 108, 0.02);
 }
 
-.purpose-slider-card:hover {
-    border-color: rgba(186, 67, 108, 0.45);
-    box-shadow: 0 20px 48px -10px rgba(186, 67, 108, 0.24);
+.journey-acc-item.is-active {
+    border-left: 4px solid var(--secondary-color, #ba436c);
+    border-color: rgba(186, 67, 108, 0.28);
+    box-shadow: 0 6px 20px rgba(186, 67, 108, 0.08);
 }
 
-.purpose-journey-swiper {
+.journey-acc-header {
     width: 100%;
-    aspect-ratio: 1 / 1;
-    border-radius: 24px;
-    overflow: hidden;
-    background: #fdf8f6;
-}
-
-.purpose-journey-slide {
-    width: 100% !important;
-    height: 100% !important;
-    overflow: hidden;
-    background: #fdf8f6;
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: space-between;
+    padding: 14px 18px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+    outline: none;
 }
 
-.purpose-journey-img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-    display: block;
-    transition: transform 0.7s ease;
-}
-
-.purpose-slider-card:hover .purpose-journey-img {
-    transform: scale(1.03);
-}
-
-/* Pagination Dots */
-.purpose-journey-pagination {
-    position: absolute !important;
-    bottom: 16px !important;
-    left: 0 !important;
-    width: 100% !important;
-    text-align: center !important;
-    z-index: 10 !important;
-}
-
-.purpose-journey-pagination .swiper-pagination-bullet {
-    width: 9px;
-    height: 9px;
-    background: #ffffff;
-    opacity: 0.65;
-    margin: 0 4px !important;
-    transition: all 0.35s ease;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
-}
-
-.purpose-journey-pagination .swiper-pagination-bullet-active {
-    width: 26px;
-    border-radius: 6px;
-    background: var(--secondary-color, #ba436c);
-    opacity: 1;
-    box-shadow: 0 2px 10px rgba(186, 67, 108, 0.6);
-}
-
-.purpose-quote-impact {
-    font-family: var(--brand-font-sans, 'Lato', sans-serif);
-    font-size: clamp(0.82rem, 0.9vw, 0.88rem);
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--secondary-color, #ba436c);
-    margin: 0;
-}
-
-/* ==========================================================================
-   4. Evolution Journey Section (2 Columns in Row 1, 3rd Item in Row 2)
-   ========================================================================== */
-.purpose-evolution-grid {
-    max-width: 1200px;
-    width: 100%;
-    margin-top: clamp(2.5rem, 4vw, 3.5rem);
-}
-
-.evolution-card {
-    background-color: #ffffff;
-    border-radius: 22px;
-    border: 1.5px solid rgba(186, 67, 108, 0.16);
-    box-shadow: 0 10px 32px -8px rgba(186, 67, 108, 0.08), 0 3px 12px rgba(17, 17, 51, 0.02);
-    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
-                box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1),
-                border-color 0.35s ease;
-}
-
-.evolution-card:hover {
-    transform: translateY(-4px);
-    border-color: var(--secondary-color, #ba436c);
-    box-shadow: 0 18px 42px -10px rgba(186, 67, 108, 0.22), 0 6px 16px rgba(17, 17, 51, 0.04);
-}
-
-/* Column Cards (Row 1: Milestones 1 & 2) */
-.evolution-col-card {
+.journey-acc-left {
     display: flex;
-    flex-direction: column;
-    padding: clamp(1.25rem, 1.75vw, 1.75rem);
-    height: 100%;
+    align-items: center;
+    gap: 14px;
 }
 
-.evolution-card-img-wrap {
-    width: 100%;
-    height: clamp(220px, 18vw, 270px);
-    border-radius: 16px;
-    overflow: hidden;
-    position: relative;
-    background: #f7f3ee;
-    border: 1px solid rgba(186, 67, 108, 0.12);
-    margin-bottom: clamp(1.25rem, 1.6vw, 1.5rem);
-    flex-shrink: 0;
-}
-
-.evolution-card-img-wrap img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-    display: block;
-    transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.evolution-card:hover .evolution-card-img-wrap img {
-    transform: scale(1.04);
-}
-
-.evolution-card-body {
-    display: flex;
-    flex-direction: column;
-    flex-grow: 1;
-}
-
-.evolution-icon-wrap {
-    width: 44px;
-    height: 44px;
+.journey-acc-icon {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
     border-radius: 50%;
     background: rgba(186, 67, 108, 0.08);
-    border: 1px solid rgba(186, 67, 108, 0.18);
     color: var(--secondary-color, #ba436c);
-    display: inline-flex;
+    display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 1.15rem;
-    flex-shrink: 0;
-    transition: transform 0.35s ease, background 0.35s ease, color 0.35s ease;
+    line-height: 1;
 }
 
-.evolution-card:hover .evolution-icon-wrap {
-    background: var(--secondary-color, #ba436c);
-    color: #ffffff;
-    transform: scale(1.06) rotate(6deg);
-}
-
-.evolution-card-title {
-    font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
-    font-size: clamp(1.22rem, 1.4vw, 1.4rem);
-    font-weight: 500;
-    line-height: 1.35;
-    color: var(--heading-color, #111133);
-}
-
-.evolution-card-desc {
-    font-family: var(--brand-font-sans, 'Lato', system-ui, -apple-system, sans-serif);
-    font-size: clamp(0.94rem, 1vw, 1rem);
-    font-weight: 400;
-    line-height: 1.82;
-    color: #475569;
-}
-
-.evolution-card-desc p {
-    margin-bottom: 0.85rem;
-}
-
-.evolution-card-desc p:last-child {
-    margin-bottom: 0;
-}
-
-/* Wide Card (Row 2: 3rd Milestone) */
-.evolution-wide-card {
-    padding: clamp(1.75rem, 2.75vw, 2.5rem);
-}
-
-.evolution-wide-img-wrap {
-    height: clamp(180px, 16vw, 220px);
-    margin-bottom: 0;
-}
-
-/* Sub-brand Feature Showcase Chips */
-.evolution-sub-brands {
-    width: 100%;
-}
-
-.evolution-brand-chip {
-    background: linear-gradient(135deg, #ffffff 0%, rgba(247, 243, 238, 0.6) 100%);
-    border: 1.5px solid rgba(186, 67, 108, 0.16);
-    border-radius: 16px;
-    padding: 1rem 1.25rem;
-    box-shadow: 0 4px 14px -3px rgba(186, 67, 108, 0.08);
-    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
-}
-
-.evolution-brand-chip:hover {
-    transform: translateX(4px);
-    border-color: var(--secondary-color, #ba436c);
-    box-shadow: 0 8px 20px -4px rgba(186, 67, 108, 0.18);
-}
-
-.brand-chip-icon {
-    width: 42px;
-    height: 42px;
-    border-radius: 50%;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 1.15rem;
-    flex-shrink: 0;
-}
-
-.brand-chip-ame {
-    background: rgba(186, 67, 108, 0.1);
-    border: 1px solid rgba(186, 67, 108, 0.22);
-    color: var(--secondary-color, #ba436c);
-}
-
-.brand-chip-shamaa {
-    background: rgba(130, 56, 122, 0.1);
-    border: 1px solid rgba(130, 56, 122, 0.22);
-    color: var(--primary-color, #82387a);
-}
-
-.brand-chip-title {
+.journey-acc-icon svg {
     display: block;
-    font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
+}
+
+.journey-acc-title {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
     font-size: 1.05rem;
-    font-weight: 600;
+    font-weight: 700;
     color: var(--heading-color, #111133);
-    line-height: 1.3;
+    margin: 0;
+    letter-spacing: -0.01em;
 }
 
-.brand-chip-desc {
-    display: block;
-    font-family: var(--brand-font-sans, 'Lato', system-ui, sans-serif);
-    font-size: 0.82rem;
+.journey-acc-toggle {
+    width: 28px;
+    height: 28px;
+    min-width: 28px;
+    border-radius: 50%;
+    background: rgba(186, 67, 108, 0.1);
+    color: var(--secondary-color, #ba436c);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
     font-weight: 500;
+    line-height: 1;
+    transition: all 0.25s ease;
+}
+
+.journey-acc-item.is-active .journey-acc-toggle {
+    background: rgba(186, 67, 108, 0.15);
+}
+
+.journey-acc-body-wrap {
+    overflow: hidden;
+    animation: journeyFadeIn 0.3s ease;
+}
+
+@keyframes journeyFadeIn {
+    from { opacity: 0; transform: translateY(-4px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.journey-acc-body {
+    padding: 0 20px 18px 72px;
+}
+
+.journey-acc-body p {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: 0.95rem;
+    line-height: 1.68;
+    color: #4b5563;
+    margin: 0;
+    text-align: justify;
+    text-justify: inter-word;
+}
+
+/* Right Column: Tall Portrait Image Card */
+.journey-image-card {
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 14px 36px rgba(17, 17, 51, 0.09);
+    height: 100%;
+    min-height: 480px;
+    max-height: 560px;
+    position: relative;
+    background: #ede3df;
+}
+
+.journey-swiper {
+    width: 100%;
+    height: 100%;
+}
+
+.journey-slide-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+
+/* Bottom Card: Our Shared Vision */
+.journey-vision-card {
+    background: #ffffff;
+    border: 1.5px solid rgba(186, 67, 108, 0.16);
+    border-radius: 22px;
+    padding: clamp(1.75rem, 3vw, 2.5rem);
+    margin-top: clamp(2.5rem, 4vw, 3.5rem);
+    box-shadow: 0 4px 20px rgba(186, 67, 108, 0.05);
+}
+
+.vision-left-col {
+    border-right: 1px solid rgba(186, 67, 108, 0.16);
+    padding-right: clamp(1.5rem, 3vw, 3rem);
+}
+
+.vision-icon-circle {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    border-radius: 50%;
+    background: rgba(186, 67, 108, 0.08);
+    color: var(--secondary-color, #ba436c);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+}
+
+.vision-icon-circle svg {
+    display: block;
+}
+
+.vision-title {
+    font-family: var(--brand-font-marcellus, 'Marcellus', serif);
+    font-size: clamp(1.35rem, 1.8vw, 1.65rem);
+    color: var(--heading-color, #111133);
+    margin: 0;
+    font-weight: 400;
+}
+
+.vision-description {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: 0.98rem;
+    line-height: 1.68;
+    color: #4b5563;
+    margin: 0;
+}
+
+.vision-cards-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-left: clamp(0.5rem, 2vw, 1.5rem);
+}
+
+.vision-brand-link {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 18px;
+    background: #ffffff;
+    border: 1.2px solid rgba(186, 67, 108, 0.15);
+    border-radius: 16px;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.vision-brand-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(186, 67, 108, 0.1);
+    border-color: rgba(186, 67, 108, 0.35);
+}
+
+.vision-brand-logo-circle {
+    width: 46px;
+    height: 46px;
+    min-width: 46px;
+    border-radius: 50%;
+    background: rgba(186, 67, 108, 0.06);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px;
+}
+
+.vision-brand-logo-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.vision-brand-name {
+    font-family: var(--brand-font-marcellus, 'Marcellus', serif);
+    font-size: 1.18rem;
+    color: var(--heading-color, #111133);
+    margin: 0 0 2px 0;
+    font-weight: 400;
+}
+
+.vision-brand-tagline {
+    font-family: var(--brand-font-sans, 'Lato', sans-serif);
+    font-size: 0.88rem;
     color: #64748b;
-    line-height: 1.4;
-    margin-top: 2px;
+    margin: 0;
 }
 
-/* Responsive Adaptations */
 @media (max-width: 991.98px) {
-    .purpose-section {
-        padding: clamp(3.5rem, 5.5vw, 4.5rem) 0;
-        background-size: cover;
-        background-position: center center;
+    .vision-left-col {
+        border-right: none;
+        border-bottom: 1px solid rgba(186, 67, 108, 0.16);
+        padding-right: 0;
+        padding-bottom: 1.5rem;
     }
-    .purpose-container {
-        padding: 0 1.5rem;
+    .vision-cards-stack {
+        padding-left: 0;
+        padding-top: 0.5rem;
     }
-    .purpose-content-wrap {
-        max-width: 100%;
+    .journey-image-card {
+        min-height: 380px;
+        max-height: 420px;
     }
-    .purpose-heading {
-        font-size: clamp(1.8rem, 3.5vw, 2.35rem);
-        margin-bottom: 1.5rem;
-    }
-    .purpose-description {
-        font-size: 1rem;
-        line-height: 1.8;
-    }
-    .purpose-quote-callout {
-        padding: 1.25rem 1.5rem;
-    }
-    .purpose-slider-card {
-        max-width: 520px;
-        margin: 1.5rem auto 0;
-    }
-    .evolution-col-card {
-        padding: 1.25rem;
-    }
-    .evolution-card-img-wrap {
-        height: 240px;
-    }
-    .evolution-wide-card {
-        padding: 1.5rem 1.25rem;
-    }
-}
-
-@media (max-width: 767.98px) {
-    .purpose-section {
-        padding: 3rem 0;
-        background-size: cover;
-    }
-    .purpose-container {
-        padding: 0 1rem;
-    }
-    .purpose-heading {
-        font-size: 1.65rem;
-        line-height: 1.28;
-        margin-bottom: 1.25rem;
-    }
-    .purpose-description {
-        font-size: 0.96rem;
-        line-height: 1.75;
-        margin-bottom: 1.15rem;
-    }
-    .purpose-quote-callout {
-        padding: 1rem 1.15rem;
-        border-radius: 12px;
-    }
-    .evolution-card-img-wrap {
-        height: 210px;
-        border-radius: 14px;
-    }
-    .evolution-icon-wrap {
-        width: 38px;
-        height: 38px;
-        font-size: 1.05rem;
-    }
-    .evolution-card-title {
-        font-size: 1.18rem;
-    }
-    .evolution-card-desc {
-        font-size: 0.92rem;
-        line-height: 1.75;
-    }
-    .evolution-brand-chip {
-        padding: 0.85rem 1rem;
-    }
-    .brand-chip-icon {
-        width: 36px;
-        height: 36px;
-        font-size: 1rem;
-    }
-    .brand-chip-title {
-        font-size: 0.98rem;
-    }
-    .brand-chip-desc {
-        font-size: 0.78rem;
+    .journey-acc-body {
+        padding-left: 18px;
     }
 }
