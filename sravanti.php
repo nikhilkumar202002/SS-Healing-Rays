@@ -62,6 +62,24 @@ include __DIR__ . '/common/header.php';
                         </p>
                     </div>
 
+                    <!-- Profile Primary Actions -->
+                    <div class="profile-hero-actions d-flex flex-wrap gap-3 mb-5">
+                        <?php
+                            $btn_text  = 'Book Clarity Call';
+                            $btn_url   = 'tel:' . preg_replace('/[^\d+]/', '', $phone_tel);
+                            $btn_class = 'Btn-Profile-Primary';
+                            $btn_attr  = 'title="Call ' . htmlspecialchars($phone_number) . '"';
+                            include __DIR__ . '/common/button.php';
+                        ?>
+                        <?php
+                            $btn_text  = 'Connect on WhatsApp';
+                            $btn_url   = $whatsapp_url;
+                            $btn_class = 'Btn-Profile-Secondary';
+                            $btn_attr  = 'target="_blank" rel="noopener noreferrer" title="Chat with Sravanti on WhatsApp"';
+                            include __DIR__ . '/common/button.php';
+                        ?>
+                    </div>
+
                     <!-- ==============================================================
                          Section 1: My Journey – From Personal Healing to Guiding Others
                          ============================================================== -->
@@ -75,7 +93,7 @@ include __DIR__ . '/common/header.php';
                         </p>
 
                         <p class="profile-story-text">
-                            My deeper journey into healing began nearly a decade ago when I started practising Reiki along with my friend Shri Parvati. Initially, my intention was to work through my own physical, emotional and work-life balance challenges.
+                            My deeper journey into healing began nearly a decade ago when I started practising Reiki along with my friend Sreeparvathy. Initially, my intention was to work through my own physical, emotional and work-life balance challenges.
                         </p>
 
                         <p class="profile-story-text">
@@ -405,16 +423,16 @@ include __DIR__ . '/common/header.php';
                         <div class="profile-clarity-actions">
                             <?php
                                 $btn_text  = 'BOOK YOUR CLARITY CALL';
-                                $btn_url   = $whatsapp_url;
+                                $btn_url   = 'tel:' . preg_replace('/[^\d+]/', '', $phone_tel);
                                 $btn_class = 'Btn-Profile-Primary';
-                                $btn_attr  = 'target="_blank" rel="noopener noreferrer"';
+                                $btn_attr  = 'title="Call ' . htmlspecialchars($phone_number) . '"';
                                 include __DIR__ . '/common/button.php';
                             ?>
                             <?php
-                                $btn_text  = 'DM on Instagram';
-                                $btn_url   = 'https://www.instagram.com/sravantiheals/';
+                                $btn_text  = 'Connect on WhatsApp';
+                                $btn_url   = $whatsapp_url;
                                 $btn_class = 'Btn-Profile-Secondary';
-                                $btn_attr  = 'target="_blank" rel="noopener noreferrer"';
+                                $btn_attr  = 'target="_blank" rel="noopener noreferrer" title="Chat with Sravanti on WhatsApp"';
                                 include __DIR__ . '/common/button.php';
                             ?>
                         </div>
@@ -641,14 +659,14 @@ include __DIR__ . '/common/header.php';
                             <div class="profile-sticky-btn-group profile-sticky-btn-row d-flex flex-row align-items-center gap-2 mt-3">
                                 <?php
                                     $btn_text  = 'Book Clarity Call';
-                                    $btn_url   = $whatsapp_url;
+                                    $btn_url   = 'tel:' . preg_replace('/[^\d+]/', '', $phone_tel);
                                     $btn_class = 'Btn-Profile-Sticky-WA';
-                                    $btn_attr  = 'target="_blank" rel="noopener noreferrer" title="Book Your Clarity Call"';
+                                    $btn_attr  = 'title="Call ' . htmlspecialchars($phone_number) . '"';
                                     include __DIR__ . '/common/button.php';
                                 ?>
                                 <?php
                                     $btn_text  = 'Enquire Online';
-                                    $btn_url   = 'contact.php?practitioner=Sravanti';
+                                    $btn_url   = 'contact';
                                     $btn_class = 'Btn-Profile-Sticky-Enquire';
                                     $btn_attr  = 'title="Enquire Online"';
                                     include __DIR__ . '/common/button.php';

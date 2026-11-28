@@ -59,6 +59,71 @@
                 });
             });
         }
+
+        // Global In-Page Section Scroll & Base-HREF Protection
+        // Intercepts in-page hash links to prevent <base href="/"> from navigating to homepage with reload
+        document.addEventListener('click', function (e) {
+            const link = e.target.closest('a[href*="#"]');
+            if (!link) return;
+
+            const href = link.getAttribute('href');
+            if (!href || href === '#' || href.startsWith('tel:') || href.startsWith('mailto:')) return;
+
+            // Skip Bootstrap modal triggers
+            if (link.hasAttribute('data-bs-toggle') || link.hasAttribute('data-bs-target')) return;
+
+            const hashIndex = href.indexOf('#');
+            if (hashIndex === -1) return;
+
+            const hash = href.substring(hashIndex);
+            const targetId = hash.substring(1);
+            if (!targetId) return;
+
+            // Check if link is intended for the current page
+            const linkPath = href.substring(0, hashIndex).replace(/^\/|\/$/g, '');
+            const currentPath = window.location.pathname.replace(/^\/|\/$/g, '');
+
+            if (linkPath === '' || linkPath === currentPath || href.startsWith('#')) {
+                const targetEl = document.getElementById(targetId);
+                if (targetEl) {
+                    e.preventDefault();
+                    const headerEl = document.getElementById('siteHeader');
+                    const headerHeight = headerEl ? headerEl.offsetHeight : 70;
+                    const elementPosition = targetEl.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerHeight - 16;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+
+                    if (window.history && window.history.pushState) {
+                        const newUrl = window.location.pathname + window.location.search + hash;
+                        window.history.pushState(null, null, newUrl);
+                    }
+                }
+            }
+        });
+
+        // Smooth scroll on direct load or refresh if hash is in URL
+        if (window.location.hash) {
+            const initialTargetId = window.location.hash.substring(1);
+            if (initialTargetId) {
+                setTimeout(function () {
+                    const targetEl = document.getElementById(initialTargetId);
+                    if (targetEl) {
+                        const headerEl = document.getElementById('siteHeader');
+                        const headerHeight = headerEl ? headerEl.offsetHeight : 70;
+                        const elementPosition = targetEl.getBoundingClientRect().top;
+                        const offsetPosition = elementPosition + window.pageYOffset - headerHeight - 16;
+                        window.scrollTo({
+                            top: offsetPosition,
+                            behavior: 'smooth'
+                        });
+                    }
+                }, 200);
+            }
+        }
     }
 
     if (document.readyState === 'loading') {

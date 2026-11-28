@@ -25,7 +25,7 @@ $wellness_courses = [
         ],
         'image'       => 'assets/images/gallery/WhatsApp Image 2026-10-17 at 1.22.40 PM.jpeg',
         'alt'         => 'SPANDAN Personal Wellness Mentoring with Sreeparvathy at SS Healing Rays',
-        'url'         => 'contact.php?course=Spandan',
+        'url'         => 'contact',
     ],
     [
         'id'          => 'chetan',
@@ -43,7 +43,7 @@ $wellness_courses = [
         ],
         'image'       => 'assets/images/gallery/WhatsApp Image 2026-10-17 at 1.22.42 PM.jpeg',
         'alt'         => 'CHETAN Integrated Mind, Body and Spirit Programme with Sravanti at SS Healing Rays',
-        'url'         => 'contact.php?course=Chetan',
+        'url'         => 'contact',
     ],
 ];
 ?>
