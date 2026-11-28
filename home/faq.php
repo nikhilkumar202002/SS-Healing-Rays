@@ -108,10 +108,12 @@ $faq_items = $faq_items ?? [
             </p>
             <div class="faq-help-action d-flex justify-content-center">
                 <?php
+                    $faq_phone_tel = $phone_tel ?? '+919000606792';
+                    $faq_phone_num = $phone_number ?? '+91 90006 06792';
                     $btn_text  = $faq_cta_text ?? 'Book a Clarity Call';
-                    $btn_url   = $faq_cta_url ?? '#bookingModal';
+                    $btn_url   = $faq_cta_url ?? ('tel:' . preg_replace('/[^\d+]/', '', $faq_phone_tel));
                     $btn_class = $faq_cta_class ?? 'Btn-Faq-Clarity';
-                    $btn_attr  = $faq_cta_attr ?? 'data-bs-toggle="modal" data-bs-target="#bookingModal" aria-haspopup="dialog"';
+                    $btn_attr  = $faq_cta_attr ?? ('title="Call ' . htmlspecialchars($faq_phone_num) . '"');
                     include dirname(__DIR__) . '/common/button.php';
                 ?>
             </div>

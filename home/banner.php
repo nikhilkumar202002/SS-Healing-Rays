@@ -1,5 +1,12 @@
 <?php
 
+$banner_phone_tel = $phone_tel ?? '+919000606792';
+$banner_phone_num = $phone_number ?? '+91 90006 06792';
+$banner_wa_url    = $cta_url ?? 'https://wa.me/919000606792';
+if (strpos($banner_wa_url, 'text=') === false) {
+    $banner_wa_url .= '?text=' . rawurlencode('Hi, I would like to connect with SS Healing Rays.');
+}
+
 $banner_slides = $banner_slides ?? [
     [
         'image'       => 'assets/banner/hero-main-banner.jpg',
@@ -7,8 +14,10 @@ $banner_slides = $banner_slides ?? [
         'description' => 'Heal and find balance through gentle one-to-one guidance that helps you reconnect with yourself and navigate life with greater ease and grace.',
         'btn1_text'   => 'Explore Our Services',
         'btn1_url'    => '#services',
+        'btn1_attr'   => 'title="Explore Our Services"',
         'btn2_text'   => 'Book Clarity Call',
-        'btn2_url'    => '#booking',
+        'btn2_url'    => 'tel:' . preg_replace('/[^\d+]/', '', $banner_phone_tel),
+        'btn2_attr'   => 'title="Call ' . htmlspecialchars($banner_phone_num) . '"',
     ],
     [
         'image'       => 'assets/banner/banner-3.jpeg',
@@ -16,8 +25,10 @@ $banner_slides = $banner_slides ?? [
         'description' => 'Join empowering wellness master classes, guided group meditation and certified healing courses designed to nurture deep peace and radiant vitality.',
         'btn1_text'   => 'Join Workshop',
         'btn1_url'    => 'workshop',
+        'btn1_attr'   => 'title="Join Workshop"',
         'btn2_text'   => 'Connect with us',
-        'btn2_url'    => '#bookingModal',
+        'btn2_url'    => $banner_wa_url,
+        'btn2_attr'   => 'target="_blank" rel="noopener noreferrer" title="Chat with us on WhatsApp"',
     ],
 ];
 ?>
@@ -61,23 +72,24 @@ $banner_slides = $banner_slides ?? [
                         </p>
 
                         <div class="banner-actions">
-                            <!-- Primary CTA Button (Explore Retreats ↗) -->
+                            <!-- Primary CTA Button -->
                             <?php if (!empty($slide['btn1_text'])): ?>
                                 <?php
                                     $btn_text  = $slide['btn1_text'];
                                     $btn_url   = $slide['btn1_url'] ?? '#services';
                                     $btn_class = 'Btn-Banner-Primary';
+                                    $btn_attr  = $slide['btn1_attr'] ?? '';
                                     include dirname(__DIR__) . '/common/button.php';
                                 ?>
                             <?php endif; ?>
 
-                            <!-- Secondary Ghost CTA Button (Triggers Booking Modal) -->
+                            <!-- Secondary Ghost CTA Button -->
                             <?php if (!empty($slide['btn2_text'])): ?>
                                 <?php
                                     $btn_text  = $slide['btn2_text'];
-                                    $btn_url   = '#bookingModal';
+                                    $btn_url   = $slide['btn2_url'] ?? '#';
                                     $btn_class = 'Btn-Banner-Ghost';
-                                    $btn_attr  = 'data-bs-toggle="modal" data-bs-target="#bookingModal" aria-haspopup="dialog"';
+                                    $btn_attr  = $slide['btn2_attr'] ?? '';
                                     include dirname(__DIR__) . '/common/button.php';
                                 ?>
                             <?php endif; ?>
