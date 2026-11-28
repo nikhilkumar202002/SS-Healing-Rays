@@ -3,7 +3,7 @@
 $is_standalone_form = (basename($_SERVER['SCRIPT_FILENAME'] ?? '') === 'serviceform.php');
 
 $service_modal_consultants = [
-    'Sreeparvathy | Emotional wellness Coach',
+    'Sreeparvathy C M | Emotional wellness Coach',
     'Sravanti | Healer • Coach • Yoga',
 ];
 

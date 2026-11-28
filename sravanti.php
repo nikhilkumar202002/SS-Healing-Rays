@@ -1,7 +1,7 @@
 <?php
 
-$page_title        = 'Sravanti Chitturi – Energy Healing Practitioner, Inner Transformation Coach & Therapeutic Yoga Teacher | SS Healing Rays';
-$page_description  = 'Awaken your inner balance with Sravanti Chitturi through integrated Energy Healing, Emotional Well-being, Meditation, and Therapeutic Yoga at SS Healing Rays.';
+$page_title        = 'Sravanti – Energy Healing Practitioner, Inner Transformation Coach & Therapeutic Yoga Teacher | SS Healing Rays';
+$page_description  = 'Awaken your inner balance with Sravanti through integrated Energy Healing, Emotional Well-being, Meditation, and Therapeutic Yoga at SS Healing Rays.';
 $current_page      = 'about';
 
 // WhatsApp Direct Connect Configuration with Initial Message
@@ -19,7 +19,7 @@ include __DIR__ . '/common/header.php';
 ?>
 
 <main class="profile-page-wrapper">
-    <section class="profile-section position-relative" id="sravantiProfile" aria-label="Sravanti Chitturi Personal Profile Details">
+    <section class="profile-section position-relative" id="sravantiProfile" aria-label="Sravanti Personal Profile Details">
         <div class="container">
             <div class="row g-4 g-xl-5 align-items-start">
        
@@ -33,14 +33,14 @@ include __DIR__ . '/common/header.php';
                         <ol class="breadcrumb mb-0">
                             <li class="breadcrumb-item"><a href="/">Home</a></li>
                             <li class="breadcrumb-item"><a href="aboutus">About Us</a></li>
-                            <li class="breadcrumb-item active" aria-current="page">Sravanti Chitturi</li>
+                            <li class="breadcrumb-item active" aria-current="page">Sravanti</li>
                         </ol>
                     </nav>
 
                     <!-- Practitioner Eyebrow Badge & Title -->
                     <div class="profile-pretitle-badge">
                         <i class="bi bi-flower1" aria-hidden="true"></i>
-                        <span>Sravanti Chitturi</span>
+                        <span>Sravanti</span>
                     </div>
 
                     <span class="profile-title-tagline d-block">
@@ -131,7 +131,7 @@ include __DIR__ . '/common/header.php';
                                         <span class="modality-tag"><i class="bi bi-check2"></i> Angel Therapy</span>
                                         <span class="modality-tag"><i class="bi bi-check2"></i> Ho'oponopono</span>
                                         <span class="modality-tag"><i class="bi bi-check2"></i> Inner Child Healing</span>
-                                        <span class="modality-tag"><i class="bi bi-check2"></i> Traditional Energy Healing</span>
+                                        <span class="modality-tag"><i class="bi bi-check2"></i> Energy Healing</span>
                                         <span class="modality-tag"><i class="bi bi-check2"></i> Alpha Meditation</span>
                                         <span class="modality-tag"><i class="bi bi-check2"></i> Akashic Reading</span>
                                         <span class="modality-tag"><i class="bi bi-check2"></i> Tarot Reading</span>
@@ -598,14 +598,14 @@ include __DIR__ . '/common/header.php';
                         <div class="profile-portrait-card">
                             <div class="profile-portrait-frame">
                                 <img src="assets/images/profile/sravanti.jpg" 
-                                     alt="Sravanti Chitturi – Energy Healing Practitioner, Inner Transformation Coach & Therapeutic Yoga Teacher" 
+                                     alt="Sravanti – Energy Healing Practitioner, Inner Transformation Coach & Therapeutic Yoga Teacher" 
                                      class="profile-portrait-img">
                             </div>
                         </div>
 
                         <!-- Sticky Quick Actions Card -->
                         <div class="profile-sticky-actions-card">
-                            <h4 class="profile-sticky-contact-title mt-0">Sravanti Chitturi</h4>
+                            <h4 class="profile-sticky-contact-title mt-0">Sravanti</h4>
                             <p class="profile-sticky-contact-desc mb-2">
                                 Energy Healing Practitioner &bull; Inner Transformation Coach &bull; Therapeutic Yoga Teacher
                             </p>

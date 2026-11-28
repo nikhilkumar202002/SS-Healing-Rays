@@ -2,7 +2,7 @@
 
 
 $modal_consultant_options = [
-    'Sreeparvathy | Emotional wellness Coach',
+    'Sreeparvathy C M | Emotional wellness Coach',
     'Sravanti | Healer • Coach • Yoga',
 ];
 

@@ -4,7 +4,7 @@ $team_heading         = $team_heading ?? 'Meet Our <span class="title-highlight"
 
 $team_members = $team_members ?? [
     [
-        'name'        => 'Sreeparvathy',
+        'name'        => 'Sreeparvathy C M',
         'role'        => 'Founder & Master Healer',
         'image'       => 'assets/images/profile/sreeparvathi.jpg',
         'bio'         => 'Guiding you towards emotional balance and self-discovery through holistic

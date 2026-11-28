@@ -15,7 +15,7 @@ $about_healing_img        = $about_healing_img ?? (
 );
 
 $about_healing_paragraphs = $about_healing_paragraphs ?? [
-    'Founded by <strong>Sreeparvathy CM</strong> and <strong>Sravanti Chitturi</strong>, SS Healing Rays is a wellness, healing, coaching and learning platform shaped by our own experiences and years of practice.',
+    'Founded by <strong>Sreeparvathy C M</strong> and <strong>Sravanti</strong>, SS Healing Rays is a wellness, healing, coaching and learning platform shaped by our own experiences and years of practice.',
     'We bring together different modalities and practical approaches through personal sessions, courses, workshops and wellness initiatives—guided by each person\'s needs.',
 ];
 ?>
