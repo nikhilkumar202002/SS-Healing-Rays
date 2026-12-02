@@ -150,25 +150,25 @@ if (!function_exists('resolve_shamaa_img')) {
     }
 }
 
-$shamaa_therapeutic_hero_img = resolve_shamaa_img('assets/product/shamaa/offerings/Guided-Seated-Side-Stretch.jpg');
+$shamaa_therapeutic_hero_img = resolve_shamaa_img('assets/product/shamaa/Therapeutic-yoga.jpeg');
 
 $shamaa_supporting_services = [
     [
         'id'    => 'breathwork',
         'title' => 'Breathwork',
-        'image' => resolve_shamaa_img('assets/product/shamaa/offerings/Serene-Group-Pranayama-Meditation.jpg'),
+        'image' => resolve_shamaa_img('assets/product/shamaa/offerings/breathworks.jpeg'),
         'desc'  => 'Mindful breathing practices.',
     ],
     [
         'id'    => 'mudras',
         'title' => 'Mudras',
-        'image' => resolve_shamaa_img('assets/product/shamaa/offerings/Gyan-Mudra-in-Green-Serenity.jpg'),
+        'image' => resolve_shamaa_img('assets/product/shamaa/offerings/mudras.jpeg'),
         'desc'  => 'Traditional mindful gestures.',
     ],
     [
         'id'    => 'relaxation',
         'title' => 'Relaxation',
-        'image' => resolve_shamaa_img('assets/product/shamaa/offerings/Peaceful-Group-Savasana-in-a-Sunlit-Studio.jpg'),
+        'image' => resolve_shamaa_img('assets/product/shamaa/offerings/relaxation.jpeg'),
         'desc'  => 'Meditation and restful practices.',
     ],
 ];
@@ -177,25 +177,25 @@ $shamaa_supporting_practices = [
     [
         'id'    => 'practice-personalized',
         'title' => 'Personalized Yoga Sessions',
-        'image' => resolve_shamaa_img('assets/product/shamaa/offerings/Guided-Seated-Side-Stretch.jpg'),
+        'image' => resolve_shamaa_img('assets/product/shamaa/offerings/personal-yoga.jpeg'),
         'desc'  => 'One-to-one sessions shaped around the participant’s needs, comfort, experience and wellness goals.',
     ],
     [
         'id'    => 'practice-group',
         'title' => 'Group Yoga Sessions',
-        'image' => resolve_shamaa_img('assets/product/shamaa/offerings/Serene-Group-Yoga-Side-Stretch.jpg'),
+        'image' => resolve_shamaa_img('assets/product/shamaa/offerings/group-yoga.jpeg'),
         'desc'  => 'Guided group practices that encourage consistency, shared learning and a supportive practice environment.',
     ],
     [
         'id'    => 'practice-breathwork',
         'title' => 'Conscious Breathwork & Pranayama',
-        'image' => resolve_shamaa_img('assets/product/shamaa/offerings/Serene-Group-Pranayama-Meditation.jpg'),
+        'image' => resolve_shamaa_img('assets/product/shamaa/offerings/breathworks.jpeg'),
         'desc'  => 'Appropriate breathing practices introduced with care and adapted to the participant’s comfort and capacity.',
     ],
     [
         'id'    => 'practice-mudras',
         'title' => 'Mudras',
-        'image' => resolve_shamaa_img('assets/product/shamaa/offerings/Gyan-Mudra-in-Green-Serenity.jpg'),
+        'image' => resolve_shamaa_img('assets/product/shamaa/offerings/mudras.jpeg'),
         'desc'  => 'Traditional yogic hand gestures incorporated into suitable sessions to support concentration, awareness and mindful practice.',
     ],
     [
@@ -207,13 +207,13 @@ $shamaa_supporting_practices = [
     [
         'id'    => 'practice-yoga-nidra',
         'title' => 'Yoga Nidra & Restful Practices',
-        'image' => resolve_shamaa_img('assets/product/shamaa/offerings/Peaceful-Group-Savasana-in-a-Sunlit-Studio.jpg'),
+        'image' => resolve_shamaa_img('assets/product/shamaa/offerings/relaxation.jpeg'),
         'desc'  => 'Supported relaxation practices, including lying-down options when suitable.',
     ],
     [
         'id'    => 'practice-face-yoga',
         'title' => 'Face Yoga',
-        'image' => resolve_shamaa_img('assets/product/shamaa/offerings/Serene-Facial-Yoga-in-a-Green-Studio.jpg'),
+        'image' => resolve_shamaa_img('assets/product/shamaa/offerings/face-yoga.jpeg'),
         'desc'  => 'Gentle facial movements and mindful techniques that can be included in a personal self-care routine.',
     ],
 ];
