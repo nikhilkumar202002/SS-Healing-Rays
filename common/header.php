@@ -35,7 +35,7 @@ $nav_items = $nav_items ?? [
         'children' => [
             ['label' => 'Healings', 'url' => 'services'],
             ['label' => 'Training', 'url' => 'training'],
-            ['label' => 'Courses on Wellness', 'url' => 'course'],
+            ['label' => 'Holistic Transformation Program', 'url' => 'course'],
             ['label' => 'Workshops', 'url' => 'workshop'],
         ],
     ],

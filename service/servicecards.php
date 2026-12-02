@@ -35,67 +35,67 @@ $full_services_list = $full_services_list ?? [
     [
         'title' => 'Reiki Healing',
         'image' => resolve_service_img('assets/images/services/Reiki Healing.jpg'),
-        'desc'  => "Reiki is a Japanese energy-healing practice that works with universal life force energy, the vital energy understood to flow through all living beings. Reiki Grandmasters Sreeparvathy and Sravanti offer personalised Reiki sessions using their training and experience, including appropriate advanced Reiki techniques.\n\nDuring a session, Reiki is channelled to support the flow and balance of energy. The practice works with the person's energy field (aura) and chakra system, helping address perceived energetic imbalances and support a greater sense of harmony, relaxation and overall well-being.",
+        'desc'  => "A Japanese energy-healing practice working with universal life force energy. Reiki Grandmasters Sreeparvathy and Sravanti offer personalised sessions that balance the aura and chakras, supporting relaxation, harmony and overall well-being.",
         'url'   => 'contact.php?service=Reiki+Healing'
     ],
     [
         'title' => 'Crystal Healing & Crystal Spa',
         'image' => resolve_service_img('assets/images/services/Crystal Healing.jpg'),
-        'desc'  => "Our crystal services include crystal healing, chakra-focused crystal sessions and crystal spa experiences. We select crystals according to the client's stated needs and the intention of the session, and may also curate personalised crystal sets.\n\nDuring in-person sessions, crystals may be placed on or around the body as appropriate. For online sessions, selected crystals can be couriered to the client with guidance on how to hold or place them, with distance support included where suitable. Personalised crystal grids can also be prepared and charged as part of selected services.",
+        'desc'  => "Crystal healing, chakra-focused sessions and crystal spa experiences, with crystals chosen for your needs. Available in person or online with couriered crystals and guidance, plus personalised crystal sets and charged grids.",
         'url'   => 'contact.php?service=Crystal+Healing+and+Crystal+Spa'
     ],
     [
         'title' => 'Angel Healing',
         'image' => resolve_service_img('assets/images/services/Angel-Healing.jpg'),
-        'desc'  => "Angel healing is a spiritual practice that may involve prayer, intention and guided connection with angels, archangels, guardian angels and spirit-animal symbolism. Sessions are personalised around the client's intentions and may be combined with energy-based practices.\n\nWhere appropriate, sessions may also include intuitive card-based guidance or reflective readings to help clients explore their questions, gain perspective and consider possible next steps. Cards are used as a tool for reflection and guidance, not guaranteed predictions.",
+        'desc'  => "A spiritual practice of prayer, intention and guided connection with angels, archangels and guardian angels. Personalised sessions may include reflective card-based guidance to help you gain perspective, not guaranteed predictions.",
         'url'   => 'contact.php?service=Angel+Healing'
     ],
     [
         'title' => 'Energy Healing',
         'image' => resolve_service_img('assets/images/services/Energy healing.jpg'),
-        'desc'  => "These sessions draw on traditional energy-work concepts, including the body's meridian and chakra systems. The approach and techniques are selected according to the individual's needs and the purpose of the session.",
+        'desc'  => "Sessions drawing on traditional energy-work concepts, including the body's meridian and chakra systems. Techniques are selected according to your individual needs and the purpose of each session.",
         'url'   => 'contact.php?service=Energy+Healing'
     ],
     [
         'title' => 'EFT – Emotional Freedom Techniques',
         'image' => resolve_service_img('assets/images/services/EFT.jpg'),
-        'desc'  => "EFT sessions combine focused conversation with gentle tapping on selected acupressure points while bringing attention to thoughts, feelings or experiences. After understanding the client's concern through an initial conversation, we use appropriate tapping statements and guided steps to support emotional awareness and coping.",
+        'desc'  => "Focused conversation combined with gentle tapping on acupressure points while attending to thoughts and feelings. Guided tapping statements and steps support emotional awareness, release and healthier coping.",
         'url'   => 'contact.php?service=EFT'
     ],
     [
         'title' => 'Counselling & Personal Guidance',
         'image' => resolve_service_img('assets/images/services/Counselling.jpg'),
-        'desc'  => "A supportive one-to-one space to talk through personal concerns, gain perspective and explore practical next steps. As certified counsellors and EFT practitioners, we use attentive listening, relevant psychological and self-reflection tools, and a respectful, non-judgmental approach to help clients understand their concerns, consider new perspectives and identify practical next steps within the scope of our training.",
+        'desc'  => "A supportive one-to-one space to talk through concerns, gain perspective and explore practical next steps. Certified counsellors use attentive listening and self-reflection tools in a respectful, non-judgmental way.",
         'url'   => 'contact.php?service=Counselling+and+Personal+Guidance'
     ],
     [
         'title' => 'Trauma-Informed Support',
         'image' => resolve_service_img('assets/images/services/Trauma Healing.jpg'),
-        'desc'  => "A personalised, supportive process for people navigating the effects of difficult or distressing experiences. Depending on the person's needs and comfort, sessions may draw on EFT, grounding, relaxation, crystal-based practices and other complementary well-being approaches.\n\nOur Mindset Reset approach may combine EFT, grounding, relaxation, energy-based practices and guided self-reflection to help clients recognise unhelpful patterns and develop more supportive responses. The work is paced collaboratively according to individual comfort and remains complementary to, not a replacement for, appropriate trauma-focused mental-health care.",
+        'desc'  => "A gently paced, personalised process for those affected by difficult experiences, drawing on EFT, grounding, relaxation and energy-based practices. Complementary to, not a replacement for, trauma-focused mental-health care.",
         'url'   => 'contact.php?service=Trauma-Informed+Support'
     ],
     [
         'title' => 'Personal Transformation Healing',
         'image' => resolve_service_img('assets/images/services/Personal Transformation.jpg'),
-        'desc'  => "A tailored series of sessions for individuals who want to work on recurring personal challenges, strengthen self-awareness or move towards a meaningful personal goal. After a clarity conversation, we identify an appropriate combination of modalities and agree on a personalised approach.\n\nThe programme may combine more than one healing modality and focuses on building self-awareness, resilience and a constructive mindset, with agreed steps and continued guidance rather than a fixed sequence of techniques.",
+        'desc'  => "A tailored series of sessions for recurring challenges or meaningful personal goals. After a clarity conversation, we combine suitable modalities to build self-awareness, resilience and a constructive mindset, with continued guidance.",
         'url'   => 'contact.php?service=Personal+Transformation+Healing'
     ],
     [
         'title' => 'Guided Meditation & Alpha Meditation',
         'image' => resolve_service_img('assets/images/services/Guided Meditation.jpg'),
-        'desc'  => "Guided meditation sessions include practices for relaxation, focus, self-awareness and inner reflection. Depending on the session, themes may draw on the five elements, nature, visualisation, deep relaxation or alpha meditation.\n\nWe offer one-to-one meditation guidance because not every style of meditation suits every person. After understanding the client's needs, comfort and experience, we suggest an appropriate practice and adapt it to the individual.",
+        'desc'  => "One-to-one meditation for relaxation, focus and inner reflection, drawing on the five elements, nature, visualisation and alpha meditation. Each practice is chosen and adapted to your needs, comfort and experience.",
         'url'   => 'contact.php?service=Guided+Meditation+and+Alpha+Meditation'
     ],
     [
         'title' => 'Tarot Reading',
         'image' => resolve_service_img('assets/images/services/Tarot Card Reading.jpg'),
-        'desc'  => "Tarot is offered as a reflective guidance session using selected card decks to help clients explore a question, consider different perspectives and build awareness. It is not presented as a guaranteed prediction or a substitute for professional advice in health, legal or financial matters.",
+        'desc'  => "A reflective guidance session using selected card decks to explore a question, consider new perspectives and build awareness. Not a guaranteed prediction or a substitute for professional health, legal or financial advice.",
         'url'   => 'contact.php?service=Tarot+Reading'
     ],
     [
         'title' => 'Therapeutic Yoga & Yoga-Based Healing',
         'image' => resolve_service_img('assets/images/services/Therapeutic Yoga.jpg'),
-        'desc'  => "Personalised sessions combine appropriate yogic practices with a mindful, whole-person approach. Depending on the client's needs and abilities, sessions may include therapeutic asanas, breathwork, pranayama, mudras, relaxation and meditation.\n\nYou do not need to be a yoga practitioner or feel confident with asanas to begin. If you are hesitant, inflexible or unsure about getting onto a mat, we start where you are—with comfortable seated or chair-based practices, breath awareness, mudras and relaxation. As your comfort and confidence develop, we gradually introduce suitable mat-based practices at your pace. The aim is to make yoga approachable, adaptable and supportive, not intimidating.",
+        'desc'  => "Personalised sessions with therapeutic asanas, breathwork, mudras, relaxation and meditation. No experience needed: we start where you are, with seated or chair-based practices, and gently progress to the mat at your pace.",
         'url'   => 'contact.php?service=Therapeutic+Yoga'
     ],
 ];

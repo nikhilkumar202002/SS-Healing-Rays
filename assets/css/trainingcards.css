@@ -172,6 +172,47 @@
     margin: 0;
 }
 
+/* Course card tagline (under title) */
+.course-card-tagline {
+    font-family: var(--brand-font-sans, 'Lato', system-ui, sans-serif);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--secondary-color, #ba436c);
+    margin: -0.25rem 0 1rem;
+}
+
+/* Course card closing note (above button) */
+.course-card-closing {
+    margin-bottom: 1.5rem;
+}
+
+.course-card-closing-title {
+    font-family: var(--brand-font-serif, 'Playfair Display', Georgia, serif);
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--heading-color, #111133);
+    margin-bottom: 0.4rem;
+}
+
+.course-card-closing-text {
+    font-family: var(--brand-font-sans, 'Lato', system-ui, sans-serif);
+    font-size: 0.95rem;
+    line-height: 1.68;
+    color: #475569;
+    margin: 0;
+}
+
+/* Optional heading above the highlights list */
+.training-highlights-title {
+    font-family: var(--brand-font-serif, 'Playfair Display', Georgia, serif);
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--heading-color, #111133);
+    margin: 0.5rem 0 0.85rem;
+}
+
 /* 5. Key Highlights / Feature List */
 .training-highlights-list {
     display: grid;

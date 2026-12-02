@@ -9,7 +9,7 @@
 $ame_cta_headline_1 = $ame_cta_headline_1 ?? 'Let Your Crystal';
 $ame_cta_headline_2 = $ame_cta_headline_2 ?? 'Find You.';
 $ame_cta_desc       = $ame_cta_desc ?? "Not sure which crystal is right for you? Let's understand your present needs and help you find a crystal that resonates with your journey.";
-$ame_cta_btn_text   = $ame_cta_btn_text ?? 'Avail 20 minute Crystal Consultation worth Rs.399/- for FREE on every purchase';
+$ame_cta_btn_text   = $ame_cta_btn_text ?? 'Avail 15 minute Crystal Consultation worth Rs.399/- for FREE on every purchase';
 $ame_cta_btn_url    = $ame_cta_btn_url ?? '#bookingModal';
 
 $ame_cta_bg_img = $ame_cta_bg_img ?? 'assets/banner/ame-crystals-cta-banner.jpg';
@@ -65,7 +65,7 @@ if (!file_exists(dirname(__DIR__) . '/' . $ame_cta_bg_img)) {
                     $btn_icon_bg    = 'var(--primary-color, #82387a)';
                     $btn_text_color = 'var(--heading-color, #111133)';
                     $btn_icon_color = '#ffffff';
-                    $btn_attr       = 'data-bs-toggle="modal" data-bs-target="#bookingModal" data-service-title="Free 30-Min Crystal Consultation" data-service-category="Âme Crystals" aria-label="' . htmlspecialchars($ame_cta_btn_text) . '"';
+                    $btn_attr       = 'data-bs-toggle="modal" data-bs-target="#bookingModal" data-service-title="Free 15-Min Crystal Consultation" data-service-category="Âme Crystals" aria-label="' . htmlspecialchars($ame_cta_btn_text) . '"';
                     include dirname(__DIR__) . '/common/button.php';
                 ?>
             </div>

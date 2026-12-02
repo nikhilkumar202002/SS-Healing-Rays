@@ -4,45 +4,51 @@
  * Exact same alternating row layout, 80px gap, image-content height matching,
  * and button styling as trainingcards.php.
  * Features 2 Sacred Wellness Programmes:
- * 1. SPANDAN – Personal Wellness Mentoring with Sreeparvathy
- * 2. CHETAN – Integrated Mind, Body & Spirit Programme with Sravanti
+ * 1. SPANDAN – A Personal Transformation & Conscious Living Journey (Sreeparvathy)
+ * 2. CHETAN – A Holistic Healing & Transformation Journey (Sravanti)
  */
 
 $wellness_courses = [
     [
         'id'          => 'spandan',
-        'title'       => 'SPANDAN &ndash; Personal Wellness Mentoring with Sreeparvathy',
-        'badge'       => 'Personal Wellness Mentoring',
-        'desc'        => 'SPANDAN is curated and led by Sreeparvathy, Corporate Trainer and Wellness Coach. Drawing on her experience in wellness guidance and the healing modalities offered through SS Healing Rays, the programme focuses on physical, emotional and mental well-being. Its concepts and practices are designed to encourage self-awareness, personal growth and meaningful transformation.',
-        'specialised_pathway_title' => 'Specialised pathway: Healpreneur Coaching',
-        'specialised_pathway_desc'  => 'SPANDAN also includes a specialised Healpreneur Coaching pathway for participants who wish to develop their skills as independent wellness or healing practitioners. Alongside learning and personal development, this pathway covers building practitioner confidence, understanding client needs, structuring sessions and exploring responsible ways to offer services. It may help participants work towards an additional income opportunity, without guaranteeing earnings or clients.',
-        'highlights'  => [
-            'Curated & Led by Sreeparvathy, Corporate Trainer & Wellness Coach',
-            'Comprehensive Physical, Emotional & Mental Well-Being',
-            'Self-Awareness, Personal Growth & Meaningful Transformation',
-            'Specialised Pathway: Healpreneur Coaching for Practitioners',
-            'Mentorship in Client Needs, Structuring Sessions & Responsible Practice'
+        'title'       => 'SPANDAN &ndash; A Personal Transformation &amp; Conscious Living Journey',
+        'badge'       => 'Awareness | Healing | Transformation | Action',
+        'tagline'     => 'Awareness | Healing | Transformation | Action',
+        'desc'        => "SPANDAN, inspired by the essence of movement and vibration, is a guided personal transformation journey designed to help individuals identify limiting beliefs, emotional blocks and inner patterns that hold them back. Through self-awareness, holistic healing and purposeful action, the programme supports individuals in unlocking their personal potential, shifting from limitations to possibilities and moving towards a more empowered, abundant and intentional life.\n\nIt is a journey from being shaped by circumstances to becoming the conscious creator of your own life.",
+        'callouts'    => [
+            [
+                'title' => 'Guided by Sreeparvathy',
+                'desc'  => 'Corporate Trainer | Wellness Coach | Trauma Healing Coach | Reiki Grandmaster | EFT Practitioner | Energy Healer',
+            ],
+            [
+                'title' => 'Specialised Pathway: Healpreneur Coaching',
+                'desc'  => 'An opportunity for aspiring wellness practitioners to build practitioner confidence, develop client-handling skills and learn to structure healing sessions while exploring independent practice and income opportunities.',
+            ],
         ],
-        'image'       => 'assets/images/gallery/WhatsApp Image 2026-10-17 at 1.22.40 PM.jpeg',
-        'alt'         => 'SPANDAN Personal Wellness Mentoring with Sreeparvathy at SS Healing Rays',
+        'highlights'  => [],
+        'closing_title' => 'Begin Your SPANDAN Journey',
+        'closing_desc'  => "Available through guided group programmes and personalised coaching.\nTo know more about upcoming batches and enrolment, contact us.",
+        'image'       => 'assets/Course/spadan.jpeg',
+        'alt'         => 'SPANDAN – A Personal Transformation and Conscious Living Journey with Sreeparvathy',
         'url'         => 'contact',
     ],
     [
         'id'          => 'chetan',
-        'title'       => 'CHETAN &ndash; Integrated Mind, Body &amp; Spirit Programme with Sravanti',
-        'badge'       => 'Mind, Body & Spirit Integration',
-        'desc'        => "CHETAN is curated and led by Sravanti, Energy Healing Practitioner, Inner Transformation Coach and Therapeutic Yoga Teacher. It brings together suitable energy-healing practices, EFT, meditation and therapeutic yoga techniques in a personalised mentoring programme.\n\nThe programme is shaped around the participant's goals and may include mindful movement, breathwork, mudras, relaxation and other relevant practices to support physical, emotional and mental well-being.",
-        'specialised_pathway_title' => null,
-        'specialised_pathway_desc'  => null,
-        'highlights'  => [
-            'Curated & Led by Sravanti, Energy Healer, Transformation Coach & Yoga Teacher',
-            'Integrates Energy Healing, EFT, Meditation & Therapeutic Yoga',
-            'Personalised One-on-One Mentoring Shaped Around Your Goals',
-            'Mindful Movement, Breathwork, Mudras & Relaxation',
-            'Holistic Support for Physical, Emotional & Mental Well-Being'
+        'title'       => 'CHETAN &ndash; A Holistic Healing &amp; Transformation Journey',
+        'badge'       => 'Awareness | Healing | Transformation',
+        'tagline'     => 'Awareness | Healing | Transformation',
+        'desc'        => 'CHETAN brings together holistic healing practices, yogic practices and energy healing techniques in an integrated approach to release emotional and energetic blockages, restore balance and nurture overall well-being. Through guided practices and personalised wellness approaches, the programme supports greater self-awareness, inner harmony, positive life changes and the ability to embrace a happier, healthier and more abundant life.',
+        'callouts'    => [
+            [
+                'title' => 'Guided by Sravanti',
+                'desc'  => 'Reiki Grandmaster | Crystal Healer | Angelic Healing Practitioner | EFT Practitioner | Tarot Reader | Energy Exercises Practitioner | Alpha Meditation Facilitator | Yoga & Wellness Coach | Therapeutic Yoga Trainer',
+            ],
         ],
-        'image'       => 'assets/images/gallery/WhatsApp Image 2026-10-17 at 1.22.42 PM.jpeg',
-        'alt'         => 'CHETAN Integrated Mind, Body and Spirit Programme with Sravanti at SS Healing Rays',
+        'highlights'  => [],
+        'closing_title' => 'Begin Your CHETAN Journey',
+        'closing_desc'  => "Available through guided group batches and personalised sessions.\nTo know more about upcoming batches and personalised sessions, contact us.",
+        'image'       => 'assets/Course/chetan.jpeg',
+        'alt'         => 'CHETAN – A Holistic Healing and Transformation Journey with Sravanti',
         'url'         => 'contact',
     ],
 ];
@@ -88,6 +94,10 @@ $wellness_courses = [
                             <!-- Title -->
                             <h3 class="training-card-title"><?= $course['title'] ?></h3>
 
+                            <?php if (!empty($course['tagline'])): ?>
+                                <p class="course-card-tagline"><?= htmlspecialchars($course['tagline']) ?></p>
+                            <?php endif; ?>
+
                             <!-- Description -->
                             <div class="training-card-desc">
                                 <?php 
@@ -98,15 +108,16 @@ $wellness_courses = [
                                 <?php endforeach; ?>
                             </div>
 
-                            <!-- Specialised Pathway Callout (Healpreneur Coaching in SPANDAN) -->
-                            <?php if (!empty($course['specialised_pathway_title'])): ?>
+                            <!-- Callouts (Guide credentials, Specialised Pathway) -->
+                            <?php foreach (($course['callouts'] ?? []) as $callout): ?>
                                 <div class="course-specialised-pathway">
-                                    <span class="course-specialised-pathway-title"><?= htmlspecialchars($course['specialised_pathway_title']) ?></span>
-                                    <p class="course-specialised-pathway-text"><?= htmlspecialchars($course['specialised_pathway_desc']) ?></p>
+                                    <span class="course-specialised-pathway-title"><?= htmlspecialchars($callout['title']) ?></span>
+                                    <p class="course-specialised-pathway-text"><?= htmlspecialchars($callout['desc']) ?></p>
                                 </div>
-                            <?php endif; ?>
+                            <?php endforeach; ?>
 
                             <!-- Key Highlights / Feature List -->
+                            <?php if (!empty($course['highlights'])): ?>
                             <ul class="training-highlights-list list-unstyled">
                                 <?php foreach ($course['highlights'] as $highlight): ?>
                                     <li class="training-highlight-item">
@@ -119,6 +130,14 @@ $wellness_courses = [
                                     </li>
                                 <?php endforeach; ?>
                             </ul>
+                            <?php endif; ?>
+
+                            <?php if (!empty($course['closing_title'])): ?>
+                                <div class="course-card-closing">
+                                    <h4 class="course-card-closing-title"><?= htmlspecialchars($course['closing_title']) ?></h4>
+                                    <p class="course-card-closing-text"><?= nl2br(htmlspecialchars($course['closing_desc'] ?? '')) ?></p>
+                                </div>
+                            <?php endif; ?>
 
                             <!-- Main Reusable Button Component from common/button.php -->
                             <div class="training-card-action">

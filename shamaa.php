@@ -37,7 +37,7 @@ $wellness_cta_bg = file_exists(__DIR__ . '/assets/banner/cta-banner.jpg')
 ?>
 
 <?php
-$shamaa_about_img = 'assets/product/shamaa/Mindful-Wellness-Studio-Meditation.jpg';
+$shamaa_about_img = 'assets/product/shamaa/movement-as-medicine.jpeg';
 if (!file_exists(__DIR__ . '/' . $shamaa_about_img)) {
     if (file_exists(__DIR__ . '/assets/images/about/Mindful-Wellness-Studio-Meditation.jpg')) {
         $shamaa_about_img = 'assets/images/about/Mindful-Wellness-Studio-Meditation.jpg';

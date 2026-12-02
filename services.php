@@ -27,9 +27,12 @@ include __DIR__ . '/home/faq.php';
 // 4. Sacred Retreat CTA Banner
 include __DIR__ . '/home/cta-banner.php';
 
-// 5. Dynamic Service Booking Modal
+// 5. Explore Other Services (buttons to the other service pages)
+include __DIR__ . '/common/explore-services.php';
+
+// 6. Dynamic Service Booking Modal
 include __DIR__ . '/common/serviceform.php';
 
-// 6. Common Global Footer
+// 7. Common Global Footer
 include __DIR__ . '/common/footer.php';
 ?>

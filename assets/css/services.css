@@ -262,3 +262,45 @@
         font-size: 2.1rem;
     }
 }
+
+/* ==========================================================================
+   Explore Other Services (bottom of Healings / Training / Course / Workshop)
+   ========================================================================== */
+.explore-services-section {
+    padding: 70px 0 80px;
+    background: #fdf7f9;
+    border-top: 1px solid rgba(186, 67, 108, 0.12);
+}
+
+.explore-services-title {
+    font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
+    font-weight: 400;
+    line-height: 1.25;
+    color: var(--heading-color, #111133);
+    margin-bottom: 2rem;
+}
+
+.explore-services-title em {
+    font-family: var(--brand-font-serif, 'Playfair Display', Georgia, serif);
+    font-style: italic;
+    color: var(--secondary-color, #ba436c);
+}
+
+.explore-services-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem 1.25rem;
+}
+
+@media (max-width: 575.98px) {
+    .explore-services-section {
+        padding: 50px 0 60px;
+    }
+
+    .explore-services-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+}

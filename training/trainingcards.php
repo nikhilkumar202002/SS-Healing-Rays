@@ -33,14 +33,19 @@ $training_programs = [
         'number'      => '01',
         'badge'       => 'Pillar I • Energy Healing Mastery',
         'title'       => 'Usui Reiki &amp; Karuna Reiki Training',
-        'desc'        => 'Sreeparvathy and Sravanti are Reiki Grandmasters and offer structured Reiki training across available levels, including Usui Reiki and Karuna Reiki. The programmes guide students through Reiki principles and practice, self-practice, hands-on techniques and appropriate advanced methods.',
+        'desc'        => 'Progressive training from foundational to advanced Usui Reiki and Karuna Reiki, combining Reiki principles with practical techniques for self-healing, energy balancing and professional healing practice.',
+        'highlights_title' => 'What You Will Learn',
         'highlights'  => [
-            'Guided by Reiki Grandmasters Sreeparvathy & Sravanti',
-            'Structured Reiki Training Across Available Levels',
-            'Reiki Principles, Self-Practice & Daily Discipline',
-            'Hands-On Energy Channeling Techniques',
-            'Appropriate Advanced Methods & Lineage Guidance'
+            'Reiki Principles, Techniques & Daily Practice',
+            'Self-Healing, Chakra Balancing & Aura Protection',
+            'Healing Others & Advanced Reiki Healing Techniques',
+            'Understanding, Connecting with & Using Sacred Reiki Symbols',
+            'Inner Child Healing, Past Healing & Emotional Release',
+            'Healing Limiting Patterns & Programming Your Future',
+            'Distant Healing, Energy Balancing & Karuna Reiki Practices'
         ],
+        'closing_title' => 'Beyond Learning – Build Your Own Practice',
+        'closing_desc'  => 'Gain the knowledge, practical skills and mentorship to develop as a Professional Reiki Therapist, Independent Reiki Practitioner, Reiki Consultant or Reiki Trainer. Progress through successive Reiki levels up to Grandmaster training, build confidence through guided practice and explore opportunities to establish your own professional Reiki healing practice.',
         'image'       => resolve_service_img('assets/images/services/Reiki Healing.jpg'),
         'alt'         => 'Usui Reiki and Karuna Reiki Training at SS Healing Rays',
         'url'         => 'contact.php?training=Usui+Reiki+and+Karuna+Reiki+Training',
@@ -51,14 +56,17 @@ $training_programs = [
         'number'      => '02',
         'badge'       => 'Pillar II • Earth Resonance &amp; Grids',
         'title'       => 'Crystal Therapy Training',
-        'desc'        => 'Crystal therapy training is offered at different levels, progressing from foundational understanding to advanced crystal knowledge and techniques. Depending on the level, students learn about crystal properties, selection and care, chakra-related applications, personal and family use, intention-setting and crystal grids.',
+        'desc'        => 'Progressive training from foundational to advanced crystal therapy, combining crystal knowledge with practical applications for personal and professional use.',
+        'highlights_title' => 'What You Will Learn',
         'highlights'  => [
-            'Progressive Training from Foundational to Advanced',
-            'Crystal Properties, Selection & Cleansing Care',
-            'Chakra-Related Applications & Vibrational Harmonization',
-            'Practical Techniques for Personal & Family Well-Being',
-            'Intention-Setting & Sacred Crystal Grid Creation'
+            'Crystal Properties, Selection & Care',
+            'Chakra Balancing & Energy Applications',
+            'Crystal Cleansing, Charging & Intention Setting',
+            'Personal & Family Applications',
+            'Crystal Grid Design & Creation'
         ],
+        'closing_title' => 'Beyond Learning – Build Your Own Practice',
+        'closing_desc'  => 'Gain the skills to explore opportunities as an **Independent Crystal Practitioner, Crystal Consultant, Crystal Grid Creator or Trainer**, and develop your own crystal-based wellness practice and income stream.',
         'image'       => resolve_service_img('assets/images/services/Crystal Healing.jpg'),
         'alt'         => 'Crystal Therapy Training at SS Healing Rays',
         'url'         => 'contact.php?training=Crystal+Therapy+Training',
@@ -69,14 +77,17 @@ $training_programs = [
         'number'      => '03',
         'badge'       => 'Pillar III • Higher Dimensional Wisdom',
         'title'       => 'Angel Therapy Training',
-        'desc'        => 'Angel therapy programmes are offered at different levels to help learners explore spiritual practices involving angels, personal and guardian angels, intention and reflective guidance. Advanced learning may include introductory Tarot-reading skills and practical application, as specified for that level.',
+        'desc'        => 'Progressive training from foundational to advanced angel therapy, combining spiritual understanding with practical techniques for personal and professional application.',
+        'highlights_title' => 'What You Will Learn',
         'highlights'  => [
-            'Multi-Level Spiritual Exploration Programmes',
-            'Connecting with Personal & Guardian Angels',
-            'Spiritual Intention & Reflective Guidance Practices',
-            'Introductory Tarot-Reading Skills & Techniques',
-            'Practical Real-World Application for Each Level'
+            'Connecting with ArchAngels & Guardian Angels',
+            'Angel Communication & Spiritual Guidance',
+            'Intention Setting & Reflective Practices',
+            'Introduction to Tarot Reading & Interpretation',
+            'Practical Techniques for Everyday Application'
         ],
+        'closing_title' => 'Beyond Learning – Build Your Own Practice',
+        'closing_desc'  => 'Develop the skills to explore opportunities as an **Independent Angel Therapy Practitioner or Tarot Reader**, offering personalised guidance sessions and building your own spiritual wellness practice.',
         'image'       => resolve_service_img('assets/images/services/Angel-Healing.jpg'),
         'alt'         => 'Angel Therapy Training at SS Healing Rays',
         'url'         => 'contact.php?training=Angel+Therapy+Training',
@@ -87,14 +98,20 @@ $training_programs = [
         'number'      => '04',
         'badge'       => 'Pillar IV • Somatic Acupressure &amp; Mindset',
         'title'       => 'EFT Training',
-        'desc'        => "EFT training introduces learners to Emotional Freedom Techniques, beginning with personal practice and self-application. Further levels develop the knowledge and practical skills needed to use EFT responsibly when supporting others, within the learner's training and professional scope.\n\nThe training helps learners build confidence in using EFT for personal practice and, with appropriate training and adherence to professional requirements, develop the skills to offer sessions independently. For some learners, this may create an opportunity to develop an additional income stream; outcomes and client demand are not guaranteed.",
+        'desc'        => 'Progressive training in Emotional Freedom Techniques (EFT), combining powerful tapping techniques with emotional awareness and an understanding of underlying patterns to release emotional blocks, overcome limiting beliefs and support personal transformation.',
+        'highlights_title' => 'What You Will Learn',
         'highlights'  => [
-            'Foundations in Personal Practice & Self-Application',
-            'Knowledge & Skills to Support Others Responsibly',
-            'Confidence-Building for Independent Client Sessions',
-            'Adherence to Professional Requirements & Scope',
-            'Potential to Develop an Additional Income Stream'
+            'EFT Fundamentals, Tapping Techniques & Self-Healing',
+            'Releasing Fears, Phobias, Stress & Emotional Blocks',
+            'Working with Past Experiences, Trauma & Limiting Beliefs',
+            'Addressing Physical, Emotional & Mental Challenges',
+            'Clearing Relationship, Financial, Career & Abundance Blocks',
+            'Personal Peace Process & Emotional Freedom',
+            'Advanced EFT Techniques & Understanding Emotional Patterns',
+            'Identifying Individual Challenges and Guiding Others Through Tapping'
         ],
+        'closing_title' => 'Beyond Learning – Build Your Own Practice',
+        'closing_desc'  => 'Begin with basic level training focused on personal peace and clearing blockages across different areas of life. Progress to advanced level, developing the skills to identify underlying emotional patterns, understand individual challenges and guide others through structured tapping sessions. Gain the knowledge, practical experience and mentorship to become a Professional EFT Practitioner, Emotional Wellness Facilitator or EFT Trainer, and establish your own EFT practice.',
         'image'       => resolve_service_img('assets/images/services/EFT.jpg'),
         'alt'         => 'EFT Emotional Freedom Techniques Training at SS Healing Rays',
         'url'         => 'contact.php?training=EFT+Training',
@@ -155,6 +172,9 @@ $training_programs = [
                             </div>
 
                             <!-- Key Highlights / Feature List -->
+                            <?php if (!empty($program['highlights_title'])): ?>
+                                <h4 class="training-highlights-title"><?= htmlspecialchars($program['highlights_title']) ?></h4>
+                            <?php endif; ?>
                             <ul class="training-highlights-list list-unstyled">
                                 <?php foreach ($program['highlights'] as $highlight): ?>
                                     <li class="training-highlight-item">
@@ -167,6 +187,13 @@ $training_programs = [
                                     </li>
                                 <?php endforeach; ?>
                             </ul>
+
+                            <?php if (!empty($program['closing_title'])): ?>
+                                <div class="course-card-closing">
+                                    <h4 class="course-card-closing-title"><?= htmlspecialchars($program['closing_title']) ?></h4>
+                                    <p class="course-card-closing-text"><?= preg_replace('/\*\*(.+?)\*\*/', '<strong>$1</strong>', nl2br(htmlspecialchars($program['closing_desc'] ?? ''))) ?></p>
+                                </div>
+                            <?php endif; ?>
 
                             <!-- Main Reusable Button Component from common/button.php -->
                             <div class="training-card-action">
