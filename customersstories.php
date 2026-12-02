@@ -175,12 +175,9 @@ foreach ($written_list as $w) {
 
 <main class="stories-page-wrapper">
 
-    <!-- ==========================================================================
-         TESTIMONIALS SECTION: Full Multimedia Masonry Wall (Videos, Screenshots & Stories)
-         ========================================================================== -->
-    <section class="testimonials-section position-relative" id="customerStoriesGrid" aria-label="Client Testimonials and Experiences">
+    <section class="testimonials-section cs-stories-section position-relative" id="customerStoriesGrid" aria-label="Client Testimonials and Experiences">
         <div class="container">
-            
+
             <!-- Section Header -->
             <div class="testimonials-header text-center mx-auto">
                 <p class="testimonials-pretitle">VOICES OF TRANSFORMATION</p>
@@ -192,130 +189,120 @@ foreach ($written_list as $w) {
                     </span>
                 </h2>
                 <p class="stories-section-lead">
-                    Experience authentic client transformations across <?= $counts['all'] ?> real touchpoints — including <?= $counts['video'] ?> video reflections, <?= $counts['screenshot'] ?> WhatsApp message notes, and <?= $counts['written'] ?> heartfelt written journeys.
+                    Real reflections from our clients &mdash; <?= $counts['video'] ?> video stories, <?= $counts['written'] ?> written journeys and <?= $counts['screenshot'] ?> heartfelt messages.
                 </p>
             </div>
 
-            <!-- Interactive Multimedia & Modality Filter Tabs -->
-            <nav class="stories-filter-nav" aria-label="Filter testimonials by format and modality">
-                <button type="button" class="stories-filter-btn active" data-filter="all">
-                    All Media <span class="stories-filter-count"><?= $counts['all'] ?></span>
-                </button>
-                <button type="button" class="stories-filter-btn" data-filter="video">
-                    <i class="bi bi-play-circle-fill"></i> Videos <span class="stories-filter-count"><?= $counts['video'] ?></span>
-                </button>
-                <button type="button" class="stories-filter-btn" data-filter="written">
-                    <i class="bi bi-card-text"></i> Written Stories <span class="stories-filter-count"><?= $counts['written'] ?></span>
-                </button>
-                <button type="button" class="stories-filter-btn" data-filter="screenshot">
-                    <i class="bi bi-whatsapp"></i> Chat &amp; Social Notes <span class="stories-filter-count"><?= $counts['screenshot'] ?></span>
-                </button>
-                <button type="button" class="stories-filter-btn" data-filter="crystals">
-                    <i class="bi bi-gem"></i> Âme Crystals <span class="stories-filter-count"><?= $counts['crystals'] ?></span>
-                </button>
-                <button type="button" class="stories-filter-btn" data-filter="reiki">
-                    <i class="bi bi-stars"></i> Reiki Practice <span class="stories-filter-count"><?= $counts['reiki'] ?></span>
-                </button>
-                <button type="button" class="stories-filter-btn" data-filter="yoga">
-                    <i class="bi bi-person-arms-up"></i> SHAMAA Yoga <span class="stories-filter-count"><?= $counts['yoga'] ?></span>
-                </button>
-                <button type="button" class="stories-filter-btn" data-filter="eft">
-                    <i class="bi bi-heart-pulse"></i> EFT Clarity <span class="stories-filter-count"><?= $counts['eft'] ?></span>
-                </button>
-                <button type="button" class="stories-filter-btn" data-filter="programmes">
-                    <i class="bi bi-sun"></i> Holistic Programmes <span class="stories-filter-count"><?= $counts['programmes'] ?></span>
-                </button>
-            </nav>
-
-            <!-- Dynamic Pure CSS Columns Masonry Wall -->
-            <div class="testimonials-masonry-wall" id="storiesMasonryWall">
-                <?php foreach ($all_cards as $card): ?>
-                    
-                    <?php if ($card['kind'] === 'video'): ?>
-                        <!-- ================= CARD TYPE: VIDEO TESTIMONIAL (Pure media, no captions) ================= -->
-                        <div class="masonry-item" data-type="video" data-group="video" data-id="<?= htmlspecialchars($card['id']) ?>">
-                            <article class="masonry-testimonial-card masonry-video-card p-2 p-md-3">
-                                <div class="masonry-video-wrapper mb-0">
-                                    <video controls preload="metadata" playsinline class="masonry-video-player" aria-label="Client Video Testimonial">
-                                        <source src="<?= htmlspecialchars($card['src']) ?>" type="video/mp4">
-                                        Your browser does not support the video tag.
-                                    </video>
-                                </div>
-                            </article>
+            <!-- ================= 1. VIDEO REFLECTIONS ================= -->
+            <?php if (!empty($videos_list)): ?>
+            <div class="cs-block" id="videoStories">
+                <div class="cs-block-head">
+                    <p class="cs-block-pretitle"><i class="bi bi-play-circle-fill"></i> Video Reflections</p>
+                    <h3 class="cs-block-title">In Their Own <em>Words</em></h3>
+                </div>
+                <div class="cs-video-grid">
+                    <?php foreach ($videos_list as $card): ?>
+                        <div class="cs-video-card">
+                            <video controls preload="metadata" playsinline class="cs-video-player" aria-label="Client Video Testimonial">
+                                <source src="<?= htmlspecialchars($card['src']) ?>" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
                         </div>
-
-                    <?php elseif ($card['kind'] === 'screenshot'): ?>
-                        <!-- ================= CARD TYPE: SCREENSHOT / CHAT FEEDBACK (Pure media, no captions) ================= -->
-                        <div class="masonry-item" data-type="screenshot" data-group="screenshot" data-id="<?= htmlspecialchars($card['id']) ?>">
-                            <article class="masonry-testimonial-card masonry-screenshot-card p-2 p-md-3">
-                                <div class="masonry-screenshot-wrapper masonry-screenshot-click mb-0" 
-                                     data-full-src="<?= htmlspecialchars($card['src']) ?>" 
-                                     title="Click to view full message">
-                                    <img src="<?= htmlspecialchars($card['src']) ?>" 
-                                         alt="Client Feedback" 
-                                         class="masonry-screenshot-img" 
-                                         loading="lazy">
-                                    <span class="masonry-zoom-pill"><i class="bi bi-arrows-fullscreen"></i> Tap to Zoom</span>
-                                </div>
-                            </article>
-                        </div>
-
-                    <?php else: ?>
-                        <!-- ================= CARD TYPE: WRITTEN STORY ================= -->
-                        <div class="masonry-item" data-type="written" data-group="<?= htmlspecialchars($card['group']) ?>" data-id="<?= htmlspecialchars($card['id']) ?>">
-                            <article class="masonry-testimonial-card">
-                                
-                                <!-- Header: Stars + Modality Badge -->
-                                <div class="masonry-card-header">
-                                    <div class="masonry-stars" aria-label="<?= $card['stars'] ?> out of 5 stars">
-                                        <?php for ($s = 0; $s < $card['stars']; $s++): ?>
-                                            <i class="bi bi-star-fill"></i>
-                                        <?php endfor; ?>
-                                    </div>
-                                    <span class="masonry-badge">
-                                        <i class="bi <?= htmlspecialchars($card['icon']) ?>"></i>
-                                        <?= htmlspecialchars($card['badge']) ?>
-                                    </span>
-                                </div>
-
-                                <!-- Title -->
-                                <h3 class="masonry-card-title">
-                                    <?= htmlspecialchars($card['title']) ?>
-                                </h3>
-
-                                <!-- Authentic Quotation -->
-                                <p class="masonry-quote">
-                                    &ldquo;<?= htmlspecialchars($card['quote']) ?>&rdquo;
-                                </p>
-
-                                <!-- Card Footer: Author + Guide attribution -->
-                                <div class="masonry-card-footer">
-                                    <h4 class="masonry-author">
-                                        <?= htmlspecialchars($card['author']) ?>
-                                    </h4>
-                                    <div class="masonry-meta-tags">
-                                        <?php if (!empty($card['guide'])): ?>
-                                            <span class="masonry-meta-item">
-                                                <i class="bi bi-sparkles"></i>
-                                                Guided by <?= htmlspecialchars($card['guide']) ?>
-                                            </span>
-                                        <?php endif; ?>
-                                        <?php if (!empty($card['crystal']) && $card['crystal'] !== $card['badge']): ?>
-                                            <span class="masonry-meta-item">
-                                                <i class="bi bi-gem"></i>
-                                                <?= htmlspecialchars($card['crystal']) ?>
-                                            </span>
-                                        <?php endif; ?>
-                                    </div>
-                                </div>
-
-                            </article>
-                        </div>
-
-                    <?php endif; ?>
-
-                <?php endforeach; ?>
+                    <?php endforeach; ?>
+                </div>
             </div>
+            <?php endif; ?>
+
+            <!-- ================= 2. WRITTEN STORIES (4-line clamp) ================= -->
+            <?php if (!empty($written_list)): ?>
+            <div class="cs-block" id="writtenStories">
+                <div class="cs-block-head">
+                    <p class="cs-block-pretitle"><i class="bi bi-card-text"></i> Written Stories</p>
+                    <h3 class="cs-block-title">Journeys of <em>Healing</em></h3>
+                </div>
+
+                <nav class="stories-filter-nav" aria-label="Filter written stories by modality">
+                    <button type="button" class="stories-filter-btn active" data-filter="all">
+                        All Stories <span class="stories-filter-count"><?= $counts['written'] ?></span>
+                    </button>
+                    <?php
+                        $cs_filters = [
+                            'crystals'   => ['bi-gem', 'Âme Crystals'],
+                            'reiki'      => ['bi-stars', 'Reiki'],
+                            'yoga'       => ['bi-person-arms-up', 'SHAMAA Yoga'],
+                            'eft'        => ['bi-heart-pulse', 'EFT'],
+                            'programmes' => ['bi-sun', 'Holistic Programmes'],
+                        ];
+                        foreach ($cs_filters as $key => [$icon, $label]):
+                            if (empty($counts[$key])) continue;
+                    ?>
+                        <button type="button" class="stories-filter-btn" data-filter="<?= $key ?>">
+                            <i class="bi <?= $icon ?>"></i> <?= htmlspecialchars($label) ?> <span class="stories-filter-count"><?= $counts[$key] ?></span>
+                        </button>
+                    <?php endforeach; ?>
+                </nav>
+
+                <div class="cs-written-grid">
+                    <?php foreach ($written_list as $card): ?>
+                        <article class="cs-written-card" data-group="<?= htmlspecialchars($card['group']) ?>">
+                            <div class="cs-written-top">
+                                <div class="masonry-stars" aria-label="<?= $card['stars'] ?> out of 5 stars">
+                                    <?php for ($s = 0; $s < $card['stars']; $s++): ?>
+                                        <i class="bi bi-star-fill"></i>
+                                    <?php endfor; ?>
+                                </div>
+                                <span class="masonry-badge">
+                                    <i class="bi <?= htmlspecialchars($card['icon']) ?>"></i>
+                                    <?= htmlspecialchars($card['badge']) ?>
+                                </span>
+                            </div>
+
+                            <h4 class="cs-written-title"><?= htmlspecialchars($card['title']) ?></h4>
+
+                            <p class="cs-written-quote">&ldquo;<?= htmlspecialchars($card['quote']) ?>&rdquo;</p>
+                            <button type="button" class="cs-read-more" aria-expanded="false" hidden>Read more</button>
+
+                            <div class="cs-written-footer">
+                                <span class="cs-written-author"><?= htmlspecialchars($card['author']) ?></span>
+                                <?php if (!empty($card['guide'])): ?>
+                                    <span class="masonry-meta-item"><i class="bi bi-stars"></i> Guided by <?= htmlspecialchars($card['guide']) ?></span>
+                                <?php endif; ?>
+                            </div>
+                        </article>
+                    <?php endforeach; ?>
+                </div>
+            </div>
+            <?php endif; ?>
+
+            <!-- ================= 3. CLIENT MESSAGES (Slider) ================= -->
+            <?php if (!empty($screenshots_list)): ?>
+            <div class="cs-block" id="messageStories">
+                <div class="cs-block-head cs-block-head--split">
+                    <div>
+                        <p class="cs-block-pretitle"><i class="bi bi-whatsapp"></i> Client Messages</p>
+                        <h3 class="cs-block-title">Notes of <em>Gratitude</em></h3>
+                    </div>
+                    <div class="cs-slider-nav">
+                        <button type="button" class="cs-slider-btn cs-shots-prev" aria-label="Previous message"><i class="bi bi-arrow-left"></i></button>
+                        <button type="button" class="cs-slider-btn cs-shots-next" aria-label="Next message"><i class="bi bi-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="swiper cs-shots-swiper" id="csShotsSwiper">
+                    <div class="swiper-wrapper">
+                        <?php foreach ($screenshots_list as $card): ?>
+                            <div class="swiper-slide cs-shot-slide">
+                                <button type="button" class="cs-shot-card masonry-screenshot-click" data-full-src="<?= htmlspecialchars($card['src']) ?>" aria-label="View full message">
+                                    <img src="<?= htmlspecialchars($card['src']) ?>" alt="Client feedback message" class="cs-shot-img" loading="lazy">
+                                    <span class="masonry-zoom-pill"><i class="bi bi-arrows-fullscreen"></i> Tap to Zoom</span>
+                                </button>
+                            </div>
+                        <?php endforeach; ?>
+                    </div>
+                    <div class="swiper-pagination cs-shots-pagination"></div>
+                </div>
+            </div>
+            <?php endif; ?>
 
             <!-- Bottom Call to Action Card -->
             <div class="stories-bottom-cta">
@@ -355,72 +342,80 @@ foreach ($written_list as $w) {
 </div>
 
 <script>
-// Interactive Client-Side Masonry Filter and Image Lightbox Modal
+// Customer Stories: written-story filter, 4-line "Read more", message slider & lightbox
 document.addEventListener('DOMContentLoaded', function () {
-    const filterBtns = document.querySelectorAll('.stories-filter-btn');
-    const masonryItems = document.querySelectorAll('.masonry-item');
-    const modalElement = document.getElementById('testimonialImageModal');
-    const modalImg = document.getElementById('modalTestimonialImg');
-    const modalCap = document.getElementById('modalTestimonialCaption');
-    let bsModal = null;
-
-    if (modalElement && typeof bootstrap !== 'undefined') {
-        bsModal = new bootstrap.Modal(modalElement);
-    }
-
-    // Filter pills logic
+    // --- Written stories filter ---
+    const filterBtns = document.querySelectorAll('#writtenStories .stories-filter-btn');
+    const writtenCards = document.querySelectorAll('.cs-written-card');
     filterBtns.forEach(btn => {
         btn.addEventListener('click', function () {
             const target = this.getAttribute('data-filter');
-
-            // Toggle active pill state
             filterBtns.forEach(b => b.classList.remove('active'));
             this.classList.add('active');
-
-            // On mobile, gently scroll active pill towards center of the scroll container
             if (window.innerWidth <= 991 && typeof this.scrollIntoView === 'function') {
                 this.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
             }
-
-            // Pause any playing videos when switching filters
-            document.querySelectorAll('.masonry-video-player').forEach(v => {
-                if (!v.paused) v.pause();
+            writtenCards.forEach(card => {
+                card.hidden = !(target === 'all' || card.getAttribute('data-group') === target);
             });
-
-            // Filter items with smooth transition
-            masonryItems.forEach(item => {
-                const type = item.getAttribute('data-type');
-                const group = item.getAttribute('data-group');
-                let show = false;
-
-                if (target === 'all') {
-                    show = true;
-                } else if (target === 'video') {
-                    show = (type === 'video');
-                } else if (target === 'written') {
-                    show = (type === 'written');
-                } else if (target === 'screenshot') {
-                    show = (type === 'screenshot');
-                } else {
-                    show = (group === target);
-                }
-
-                if (show) {
-                    item.classList.remove('is-hidden');
-                } else {
-                    item.classList.add('is-hidden');
-                }
-            });
+            refreshReadMore();
         });
     });
 
-    // Screenshot click to open lightbox modal
+    // --- 4-line clamp: show "Read more" only when text overflows ---
+    function refreshReadMore() {
+        writtenCards.forEach(card => {
+            if (card.hidden) return;
+            const quote = card.querySelector('.cs-written-quote');
+            const btn = card.querySelector('.cs-read-more');
+            if (!quote || !btn || card.classList.contains('is-expanded')) return;
+            btn.hidden = quote.scrollHeight <= quote.clientHeight + 2;
+        });
+    }
+    writtenCards.forEach(card => {
+        const btn = card.querySelector('.cs-read-more');
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+            const expanded = card.classList.toggle('is-expanded');
+            btn.textContent = expanded ? 'Show less' : 'Read more';
+            btn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+        });
+    });
+    refreshReadMore();
+    window.addEventListener('resize', refreshReadMore);
+    document.fonts && document.fonts.ready.then(refreshReadMore);
+
+    // --- Lightbox for message screenshots ---
+    const modalElement = document.getElementById('testimonialImageModal');
+    const modalImg = document.getElementById('modalTestimonialImg');
+    let bsModal = null;
+    if (modalElement && typeof bootstrap !== 'undefined') {
+        bsModal = new bootstrap.Modal(modalElement);
+    }
     document.querySelectorAll('.masonry-screenshot-click').forEach(trigger => {
         trigger.addEventListener('click', function () {
-            const src = this.getAttribute('data-full-src');
-            if (modalImg) modalImg.src = src;
+            if (modalImg) modalImg.src = this.getAttribute('data-full-src');
             if (bsModal) bsModal.show();
         });
+    });
+});
+
+// --- Message screenshots slider (Swiper loads in footer) ---
+window.addEventListener('load', function () {
+    if (typeof Swiper === 'undefined' || !document.getElementById('csShotsSwiper')) return;
+    new Swiper('#csShotsSwiper', {
+        slidesPerView: 1.25,
+        spaceBetween: 14,
+        grabCursor: true,
+        loop: true,
+        autoplay: { delay: 3500, disableOnInteraction: false, pauseOnMouseEnter: true },
+        pagination: { el: '.cs-shots-pagination', clickable: true, dynamicBullets: true },
+        navigation: { nextEl: '.cs-shots-next', prevEl: '.cs-shots-prev' },
+        breakpoints: {
+            576:  { slidesPerView: 2.2, spaceBetween: 16 },
+            768:  { slidesPerView: 3,   spaceBetween: 18 },
+            1200: { slidesPerView: 4,   spaceBetween: 22 },
+        },
     });
 });
 </script>

@@ -457,7 +457,13 @@
 
 /* 7. Screenshot / Image Testimonial Card */
 .masonry-screenshot-card {
-    padding: 1.15rem !important;
+    padding: 0 !important;
+    background-color: transparent !important;
+    border: none !important;
+}
+
+.masonry-screenshot-card:hover {
+    background-color: transparent !important;
 }
 
 .masonry-screenshot-wrapper {
@@ -468,7 +474,7 @@
     background: #ffffff;
     cursor: pointer;
     margin-bottom: 0;
-    border: 1px solid rgba(17, 17, 51, 0.06);
+    border: none;
 }
 
 .masonry-screenshot-img {
@@ -558,4 +564,272 @@
     max-width: 620px;
     margin: 0 auto 2rem;
     line-height: 1.65;
+}
+
+/* ==========================================================================
+   Customer Stories Redesign (cs-*): Videos grid, 4-line written cards,
+   message screenshot slider
+   ========================================================================== */
+.cs-block {
+    margin-top: 4.5rem;
+}
+
+.testimonials-header + .cs-block {
+    margin-top: 1rem;
+}
+
+.cs-block-head {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.cs-block-head--split {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+    text-align: left;
+}
+
+.cs-block-pretitle {
+    font-family: var(--brand-font-sans, 'Lato', system-ui, sans-serif);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--secondary-color, #ba436c);
+    margin-bottom: 0.4rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.cs-block-title {
+    font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
+    font-size: clamp(1.7rem, 2.8vw, 2.25rem);
+    font-weight: 400;
+    color: var(--heading-color, #111133);
+    margin: 0;
+}
+
+.cs-block-title em {
+    font-family: var(--brand-font-serif, 'Playfair Display', Georgia, serif);
+    font-style: italic;
+    color: var(--secondary-color, #ba436c);
+}
+
+/* --- 1. Video grid --- */
+.cs-video-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.cs-video-card {
+    border-radius: 18px;
+    overflow: hidden;
+    background: #0b0b1a;
+    aspect-ratio: 9 / 16;
+}
+
+.cs-video-player {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    background: #0b0b1a;
+}
+
+@media (max-width: 991.98px) {
+    .cs-video-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 767.98px) {
+    .cs-video-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+}
+
+/* --- 2. Written stories (4-line clamp) --- */
+.cs-written-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    align-items: start;
+}
+
+.cs-written-card {
+    background: #ffffff;
+    border: 1px solid rgba(17, 17, 51, 0.08);
+    border-radius: 22px;
+    padding: 1.75rem 1.6rem;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.cs-written-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(186, 67, 108, 0.25);
+    box-shadow: 0 14px 30px rgba(186, 67, 108, 0.08);
+}
+
+.cs-written-card[hidden] {
+    display: none !important;
+}
+
+.cs-written-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+
+.cs-written-top .masonry-stars {
+    font-size: 0.92rem;
+}
+
+.cs-written-top .masonry-badge {
+    font-size: 0.7rem;
+}
+
+.cs-written-title {
+    font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
+    font-size: 1.15rem;
+    font-weight: 400;
+    line-height: 1.4;
+    color: var(--heading-color, #111133);
+    margin-bottom: 0.7rem;
+}
+
+.cs-written-quote {
+    font-family: var(--brand-font-sans, 'Lato', system-ui, sans-serif);
+    font-size: 0.98rem;
+    line-height: 1.65;
+    color: #475569;
+    margin: 0;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    line-clamp: 4;
+    overflow: hidden;
+}
+
+.cs-written-card.is-expanded .cs-written-quote {
+    -webkit-line-clamp: unset;
+    line-clamp: unset;
+    display: block;
+}
+
+.cs-read-more {
+    align-self: flex-start;
+    background: none;
+    border: none;
+    padding: 0;
+    margin-top: 0.5rem;
+    font-family: var(--brand-font-sans, 'Lato', system-ui, sans-serif);
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--secondary-color, #ba436c);
+    cursor: pointer;
+}
+
+.cs-read-more:hover {
+    text-decoration: underline;
+}
+
+.cs-written-footer {
+    margin-top: auto;
+    padding-top: 1rem;
+    margin-block-start: 1.1rem;
+    border-top: 1px solid rgba(17, 17, 51, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.cs-written-author {
+    font-family: var(--brand-font-marcellus, 'Marcellus', Georgia, serif);
+    font-size: 1.08rem;
+    color: var(--secondary-color, #ba436c);
+}
+
+@media (max-width: 1199.98px) {
+    .cs-written-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+}
+
+@media (max-width: 767.98px) {
+    .cs-written-grid { grid-template-columns: 1fr; }
+}
+
+/* --- 3. Message screenshots slider --- */
+.cs-slider-nav {
+    display: flex;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.cs-slider-btn {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    border: 1px solid rgba(186, 67, 108, 0.3);
+    background: #ffffff;
+    color: var(--secondary-color, #ba436c);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.cs-slider-btn:hover {
+    background: var(--secondary-color, #ba436c);
+    color: #ffffff;
+}
+
+.cs-shots-swiper {
+    padding-bottom: 3rem !important;
+}
+
+.cs-shot-card {
+    position: relative;
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: none;
+    background: #f3f4f6;
+    border-radius: 18px;
+    overflow: hidden;
+    cursor: pointer;
+    aspect-ratio: 3 / 5;
+}
+
+.cs-shot-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+    transition: transform 0.35s ease;
+}
+
+.cs-shot-card:hover .cs-shot-img {
+    transform: scale(1.03);
+}
+
+.cs-shot-card:hover .masonry-zoom-pill {
+    background: rgba(186, 67, 108, 0.95);
+}
+
+.cs-shots-pagination .swiper-pagination-bullet-active {
+    background: var(--secondary-color, #ba436c);
+}
+
+@media (max-width: 575.98px) {
+    .cs-block { margin-top: 3.25rem; }
+    .cs-block-head--split { align-items: flex-start; }
+    .cs-slider-btn { width: 40px; height: 40px; }
 }
