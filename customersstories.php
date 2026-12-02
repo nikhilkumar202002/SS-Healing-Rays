@@ -189,7 +189,7 @@ foreach ($written_list as $w) {
                     </span>
                 </h2>
                 <p class="stories-section-lead">
-                    Real reflections from our clients &mdash; <?= $counts['written'] ?> written journeys, <?= $counts['screenshot'] ?> heartfelt messages and <?= $counts['video'] ?> video stories.
+                    Real reflections from our clients &mdash; <?= $counts['written'] ?> written journeys and <?= $counts['screenshot'] ?> heartfelt messages.
                 </p>
             </div>
 
@@ -280,26 +280,6 @@ foreach ($written_list as $w) {
                         <?php endforeach; ?>
                     </div>
                     <div class="swiper-pagination cs-shots-pagination"></div>
-                </div>
-            </div>
-            <?php endif; ?>
-
-            <!-- ================= 3. VIDEO REFLECTIONS ================= -->
-            <?php if (!empty($videos_list)): ?>
-            <div class="cs-block" id="videoStories">
-                <div class="cs-block-head">
-                    <p class="cs-block-pretitle"><i class="bi bi-play-circle-fill"></i> Video Reflections</p>
-                    <h3 class="cs-block-title">In Their Own <em>Words</em></h3>
-                </div>
-                <div class="cs-video-grid">
-                    <?php foreach ($videos_list as $card): ?>
-                        <div class="cs-video-card">
-                            <video controls preload="metadata" playsinline class="cs-video-player" aria-label="Client Video Testimonial">
-                                <source src="<?= htmlspecialchars($card['src']) ?>" type="video/mp4">
-                                Your browser does not support the video tag.
-                            </video>
-                        </div>
-                    <?php endforeach; ?>
                 </div>
             </div>
             <?php endif; ?>
